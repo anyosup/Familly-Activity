@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 11:19",
+  "updated_at": "2026-12-01 18:39",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,76 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
-    },
-    {
-      "id": "gsc-2988",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "교육(별빛천문대]\n [별빛학교)",
-      "park": "국립광주과학관",
-      "title": "12월 야간천체관측 「별빛학교」",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "6세 이상 누구나 (2021년생 이상) ※ 초등학생까지 보호자 동반 필수\n (50명)",
-      "price": "10,000원",
-      "status": "접수예정",
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-13",
-      "event_start": "2026-12-15",
-      "event_end": "2026-12-15",
-      "time": "19:30-20:20",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_306&eduSEQ=2988",
-      "phone": "062-960-6114",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-11-30 11:19"
-    },
-    {
-      "id": "gsc-2989",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "교육(별빛천문대]\n [별 찍는 밤)",
-      "park": "국립광주과학관",
-      "title": "12월 야간천체관측 「AI 별 찍는 밤」",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "초3이상(1팀 최대 3명)\n (30명)",
-      "price": "15,000원",
-      "status": "접수예정",
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-13",
-      "event_start": "2026-12-17",
-      "event_end": "2026-12-17",
-      "time": "19:30-20:50",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_306&eduSEQ=2989",
-      "phone": "062-960-6114",
-      "age_tag": "no",
-      "group_only": false,
-      "as_of": "2026-11-30 11:19"
-    },
-    {
-      "id": "gsc-2990",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "교육(별빛천문대]\n [천문행사)",
-      "park": "국립광주과학관",
-      "title": "쌍둥이자리 유성우 기념 특별관측행사",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "6세 이상 누구나 ※ 유아, 초등학생 보호자 동시 예약 필수\n (150명)",
-      "price": "5,000원",
-      "status": "접수예정",
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-13",
-      "event_start": "2026-12-14",
-      "event_end": "2026-12-14",
-      "time": "19:00-20:10,20:20-21:00,21:10-21:50",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_306&eduSEQ=2990",
-      "phone": "062-960-6114",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2672",
@@ -115,7 +46,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2679",
@@ -138,7 +69,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2680",
@@ -161,7 +92,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2681",
@@ -184,7 +115,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2682",
@@ -207,7 +138,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2683",
@@ -230,7 +161,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2684",
@@ -253,7 +184,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2685",
@@ -276,7 +207,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2673",
@@ -299,7 +230,76 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
+    },
+    {
+      "id": "gsc-2988",
+      "source": "국립광주과학관",
+      "kind": "과학관",
+      "category": "교육(별빛천문대]\n [별빛학교)",
+      "park": "국립광주과학관",
+      "title": "12월 야간천체관측 「별빛학교」",
+      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
+      "target": "6세 이상 누구나 (2021년생 이상) ※ 초등학생까지 보호자 동반 필수\n (50명)",
+      "price": "10,000원",
+      "status": "접수중",
+      "apply_start": "2026-12-01",
+      "apply_end": "2026-12-13",
+      "event_start": "2026-12-15",
+      "event_end": "2026-12-15",
+      "time": "19:30-20:20",
+      "summary": "",
+      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_306&eduSEQ=2988",
+      "phone": "062-960-6114",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-01 18:39"
+    },
+    {
+      "id": "gsc-2989",
+      "source": "국립광주과학관",
+      "kind": "과학관",
+      "category": "교육(별빛천문대]\n [별 찍는 밤)",
+      "park": "국립광주과학관",
+      "title": "12월 야간천체관측 「AI 별 찍는 밤」",
+      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
+      "target": "초3이상(1팀 최대 3명)\n (30명)",
+      "price": "15,000원",
+      "status": "접수중",
+      "apply_start": "2026-12-01",
+      "apply_end": "2026-12-13",
+      "event_start": "2026-12-17",
+      "event_end": "2026-12-17",
+      "time": "19:30-20:50",
+      "summary": "",
+      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_306&eduSEQ=2989",
+      "phone": "062-960-6114",
+      "age_tag": "no",
+      "group_only": false,
+      "as_of": "2026-12-01 18:39"
+    },
+    {
+      "id": "gsc-2990",
+      "source": "국립광주과학관",
+      "kind": "과학관",
+      "category": "교육(별빛천문대]\n [천문행사)",
+      "park": "국립광주과학관",
+      "title": "쌍둥이자리 유성우 기념 특별관측행사",
+      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
+      "target": "6세 이상 누구나 ※ 유아, 초등학생 보호자 동시 예약 필수\n (150명)",
+      "price": "5,000원",
+      "status": "접수중",
+      "apply_start": "2026-12-01",
+      "apply_end": "2026-12-13",
+      "event_start": "2026-12-14",
+      "event_end": "2026-12-14",
+      "time": "19:30-20:10,20:20-21:00,21:10-21:50",
+      "summary": "",
+      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_306&eduSEQ=2990",
+      "phone": "062-960-6114",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2938",
@@ -322,7 +322,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2991",
@@ -345,7 +345,30 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
+    },
+    {
+      "id": "gsc-2987",
+      "source": "국립광주과학관",
+      "kind": "과학관",
+      "category": "교육(과학캠프)",
+      "park": "국립광주과학관",
+      "title": "2026 전파사랑 가족캠프",
+      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
+      "target": "초등학생 이상 자녀 2~4인 가족(18가족)\n (50명)",
+      "price": "무료",
+      "status": "접수중",
+      "apply_start": "2026-11-19",
+      "apply_end": "2026-12-03",
+      "event_start": "2026-12-05",
+      "event_end": "2026-12-06",
+      "time": "16:00-22:00",
+      "summary": "",
+      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_317&eduSEQ=2987",
+      "phone": "062-960-6114",
+      "age_tag": "no",
+      "group_only": false,
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2674",
@@ -357,7 +380,7 @@
       "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
       "target": "초등학교 전학년, 중학교 전학년 , 고등학교 전학년(초등학교,중학교,고등학교)\n (1명)",
       "price": "무료",
-      "status": "접수중",
+      "status": "접수마감",
       "apply_start": "2026-03-10",
       "apply_end": "2026-11-30",
       "event_start": "2026-03-10",
@@ -368,30 +391,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-11-30 11:19"
-    },
-    {
-      "id": "gsc-2987",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "교육(과학캠프)",
-      "park": "국립광주과학관",
-      "title": "2026 전파사랑 가족캠프",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "초등학생 이상 자녀 2~4인 가족(18가족)\n (42명)",
-      "price": "무료",
-      "status": "접수마감",
-      "apply_start": "2026-11-19",
-      "apply_end": "2026-11-29",
-      "event_start": "2026-12-05",
-      "event_end": "2026-12-06",
-      "time": "16:00-22:00",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_317&eduSEQ=2987",
-      "phone": "062-960-6114",
-      "age_tag": "no",
-      "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2742",
@@ -414,7 +414,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2952",
@@ -437,7 +437,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2977",
@@ -460,7 +460,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2971",
@@ -483,7 +483,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-2979",
@@ -506,7 +506,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-820",
@@ -529,7 +529,30 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
+    },
+    {
+      "id": "gsc-960",
+      "source": "국립광주과학관",
+      "kind": "과학관",
+      "category": "행사(주말/계기별/기념일 행사)",
+      "park": "국립광주과학관",
+      "title": "2026 크리스마스 특별행사 - 상상 가득! 패밀리 크리스마스",
+      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
+      "target": "",
+      "price": "프로그램별 상이",
+      "status": "접수중",
+      "apply_start": "2026-12-01",
+      "apply_end": "2026-12-27",
+      "event_start": "2026-12-25",
+      "event_end": "2026-12-27",
+      "time": "",
+      "summary": "",
+      "url": "https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_337&evSEQ=960",
+      "phone": "062-960-6114",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-956",
@@ -552,7 +575,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-823",
@@ -575,7 +598,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-959",
@@ -598,7 +621,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "gsc-958",
@@ -621,7 +644,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "acc-EM_0000009973",
@@ -644,7 +667,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "acc-EM_0000009974",
@@ -667,7 +690,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "ndf-9137",
@@ -692,7 +715,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "ndf-9119",
@@ -717,7 +740,7 @@
       "group_only": false,
       "notice_date": "2026-10-27",
       "closed": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "ndf-9111",
@@ -742,7 +765,7 @@
       "group_only": false,
       "notice_date": "2026-10-22",
       "closed": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "ndf-9078",
@@ -767,7 +790,7 @@
       "group_only": false,
       "notice_date": "2026-10-02",
       "closed": true,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "scb-5",
@@ -793,11 +816,6 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-01",
-          "left": 111,
-          "open": true
-        },
-        {
           "date": "2026-12-02",
           "left": 111,
           "open": true
@@ -809,12 +827,12 @@
         },
         {
           "date": "2026-12-04",
-          "left": 108,
+          "left": 103,
           "open": true
         },
         {
           "date": "2026-12-05",
-          "left": 108,
+          "left": 106,
           "open": true
         },
         {
@@ -844,7 +862,7 @@
         },
         {
           "date": "2026-12-12",
-          "left": 109,
+          "left": 106,
           "open": true
         },
         {
@@ -929,7 +947,7 @@
         },
         {
           "date": "2027-01-01",
-          "left": 111,
+          "left": 108,
           "open": true
         },
         {
@@ -1051,9 +1069,14 @@
           "date": "2027-01-29",
           "left": 111,
           "open": true
+        },
+        {
+          "date": "2027-01-30",
+          "left": 111,
+          "open": true
         }
       ],
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "scb-128",
@@ -1085,7 +1108,7 @@
         },
         {
           "date": "2026-12-05",
-          "left": 14,
+          "left": 12,
           "open": true
         },
         {
@@ -1110,7 +1133,7 @@
         },
         {
           "date": "2026-12-18",
-          "left": 30,
+          "left": 28,
           "open": true
         },
         {
@@ -1125,12 +1148,12 @@
         },
         {
           "date": "2026-12-25",
-          "left": 15,
+          "left": 13,
           "open": true
         },
         {
           "date": "2026-12-26",
-          "left": 30,
+          "left": 24,
           "open": true
         },
         {
@@ -1139,7 +1162,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "scb-126",
@@ -1171,12 +1194,12 @@
         },
         {
           "date": "2026-12-05",
-          "left": 3,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2026-12-06",
-          "left": 3,
+          "left": 1,
           "open": true
         },
         {
@@ -1186,8 +1209,8 @@
         },
         {
           "date": "2026-12-12",
-          "left": 1,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2026-12-13",
@@ -1216,8 +1239,8 @@
         },
         {
           "date": "2026-12-26",
-          "left": 0,
-          "open": false
+          "left": 1,
+          "open": true
         },
         {
           "date": "2026-12-27",
@@ -1231,13 +1254,13 @@
         },
         {
           "date": "2027-01-02",
-          "left": 7,
+          "left": 4,
           "open": true
         },
         {
           "date": "2027-01-03",
-          "left": 7,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2027-01-08",
@@ -1276,8 +1299,8 @@
         },
         {
           "date": "2027-01-23",
-          "left": 7,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2027-01-24",
@@ -1288,9 +1311,14 @@
           "date": "2027-01-29",
           "left": 7,
           "open": true
+        },
+        {
+          "date": "2027-01-30",
+          "left": 7,
+          "open": true
         }
       ],
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "scb-3",
@@ -1316,11 +1344,6 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-01",
-          "left": 150,
-          "open": true
-        },
-        {
           "date": "2026-12-02",
           "left": 150,
           "open": true
@@ -1332,7 +1355,7 @@
         },
         {
           "date": "2026-12-04",
-          "left": 150,
+          "left": 134,
           "open": true
         },
         {
@@ -1352,7 +1375,7 @@
         },
         {
           "date": "2026-12-08",
-          "left": 148,
+          "left": 142,
           "open": true
         },
         {
@@ -1466,7 +1489,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "scb-113",
@@ -1507,7 +1530,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "scb-112",
@@ -1538,7 +1561,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "fes-3432658",
@@ -1561,7 +1584,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "fes-3488655",
@@ -1584,7 +1607,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3488655",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "fes-4067214",
@@ -1607,7 +1630,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "fes-2614198",
@@ -1630,7 +1653,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-11-30 11:19"
+      "as_of": "2026-12-01 18:39"
     },
     {
       "id": "GB171XXX07172",
@@ -9784,98 +9807,6 @@
       "as_of": "2026-11-17 12:17"
     },
     {
-      "id": "gjr-1647",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "찾아가는 재난안전 인형극",
-      "park": "신청한",
-      "title": "전남광주통합특별시 찾아가는 재난안전 인형극(2026년 11월 추가모집)",
-      "place": "신청한 장소",
-      "target": "제한없음",
-      "price": "무료",
-      "status": "",
-      "apply_start": "2026-10-20 09:00",
-      "apply_end": "2026-10-31 18:00",
-      "event_start": "2026-11-10",
-      "event_end": "2026-11-30",
-      "time": "09:00~18:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve1&searchCate1=A&bookingCode=1647",
-      "capacity": "정원 100명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
-      "id": "gjr-1646",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "찾아가는 재난안전교실",
-      "park": "신청한",
-      "title": "전남광주통합특별시 찾아가는 재난안전교실(2026년 11월 추가모집)",
-      "place": "신청한 장소",
-      "target": "제한없음",
-      "price": "무료",
-      "status": "",
-      "apply_start": "2026-10-20 09:00",
-      "apply_end": "2026-10-31 18:00",
-      "event_start": "2026-11-10",
-      "event_end": "2026-11-30",
-      "time": "09:00~18:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve1&searchCate1=A&bookingCode=1646",
-      "capacity": "정원 3500명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
-      "id": "gjr-1631",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "찾아가는 재난안전 인형극",
-      "park": "신청한",
-      "title": "전남광주통합특별시 찾아가는 재난안전 인형극(2026년 11월)",
-      "place": "신청한 장소",
-      "target": "제한없음",
-      "price": "무료",
-      "status": "",
-      "apply_start": "2026-10-05 09:00",
-      "apply_end": "2026-10-15 18:00",
-      "event_start": "2026-11-01",
-      "event_end": "2026-11-30",
-      "time": "09:00~18:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve1&searchCate1=A&bookingCode=1631",
-      "capacity": "정원 160명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
-      "id": "gjr-1632",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "찾아가는 재난안전교실",
-      "park": "신청한",
-      "title": "전남광주통합특별시 찾아가는 재난안전교실(2026년 11월)",
-      "place": "신청한 장소",
-      "target": "제한없음",
-      "price": "무료",
-      "status": "",
-      "apply_start": "2026-10-01 09:00",
-      "apply_end": "2026-10-15 18:00",
-      "event_start": "2026-11-01",
-      "event_end": "2026-11-30",
-      "time": "09:00~18:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve1&searchCate1=A&bookingCode=1632",
-      "capacity": "정원 3500명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
       "id": "gjr-1664",
       "source": "광주시 바로예약",
       "kind": "광주시 체험",
@@ -9945,121 +9876,6 @@
       "as_of": "2026-11-17 12:17"
     },
     {
-      "id": "gjr-1553",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "김치체험",
-      "park": "광주김치타운",
-      "title": "광주김치타운 계절별 김치체험(단체, 8~11월 매주 목, 금)",
-      "place": "광주김치타운 본관 2층 김치체험장",
-      "target": "제한없음",
-      "price": "15,000원",
-      "status": "",
-      "apply_start": "2026-06-18 09:00",
-      "apply_end": "2026-11-24 18:00",
-      "event_start": "2026-08-01",
-      "event_end": "2026-11-30",
-      "time": "09:00~18:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve2&searchCate1=B&bookingCode=1553",
-      "capacity": "정원 21명",
-      "age_tag": "ok",
-      "group_only": true,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
-      "id": "gjr-1554",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "김치체험",
-      "park": "광주김치타운",
-      "title": "광주김치타운 계절별 김치체험(개인, 8~11월 넷째주 토)",
-      "place": "광주김치타운 본관 2층 김치체험장",
-      "target": "제한없음",
-      "price": "15,000원",
-      "status": "",
-      "apply_start": "2026-06-18 09:00",
-      "apply_end": "2026-11-24 18:00",
-      "event_start": "2026-08-01",
-      "event_end": "2026-11-30",
-      "time": "09:00~18:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve2&searchCate1=B&bookingCode=1554",
-      "capacity": "정원 36명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
-      "id": "gjr-1552",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "김치체험",
-      "park": "광주김치타운",
-      "title": "광주김치타운 모두함께 김치체험(매주 수, 8~11월)",
-      "place": "광주김치타운 본관 2층 김치체험장",
-      "target": "어린이/청소년",
-      "price": "8,000원",
-      "status": "",
-      "apply_start": "2026-06-18 09:00",
-      "apply_end": "2026-11-23 18:00",
-      "event_start": "2026-08-01",
-      "event_end": "2026-11-30",
-      "time": "09:00~18:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve2&searchCate1=B&bookingCode=1552",
-      "capacity": "정원 12명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
-      "id": "gjr-1550",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "김치체험",
-      "park": "광주김치타운",
-      "title": "광주김치타운 어린이 김치체험(매주 화, 8~11월)",
-      "place": "광주김치타운 본관 2층 김치체험장",
-      "target": "어린이/청소년",
-      "price": "8,000원",
-      "status": "",
-      "apply_start": "2026-06-18 09:00",
-      "apply_end": "2026-11-25 18:00",
-      "event_start": "2026-08-01",
-      "event_end": "2026-11-30",
-      "time": "09:00~18:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve2&searchCate1=B&bookingCode=1550",
-      "capacity": "정원 13명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
-      "id": "gjr-1432",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "초등 체험프로그램",
-      "park": "광주",
-      "title": "마한 문화유산 여행(체험관 방문형)",
-      "place": "광주 신창동 마한유적체험관",
-      "target": "어린이/청소년",
-      "price": "20,000원",
-      "status": "",
-      "apply_start": "2026-01-26 15:00",
-      "apply_end": "2026-11-30 13:21",
-      "event_start": "2026-04-01",
-      "event_end": "2026-11-30",
-      "time": "09:00~09:01",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve2&searchCate1=B&bookingCode=1432",
-      "capacity": "정원 70명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
       "id": "gjr-1434",
       "source": "광주시 바로예약",
       "kind": "광주시 체험",
@@ -10124,29 +9940,6 @@
       "summary": "",
       "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve2&searchCate1=B&bookingCode=1068",
       "capacity": "정원 7380명",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
-    },
-    {
-      "id": "gjr-1651",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "안전체험관",
-      "park": "전남광주통합특별시광주시청",
-      "title": "어린이 안전체험관 2026년 11월 교육",
-      "place": "전남광주통합특별시광주시청 1층 어린이 안전체험관",
-      "target": "기타",
-      "price": "무료",
-      "status": "",
-      "apply_start": "2026-10-25 09:00",
-      "apply_end": "2026-11-15 18:00",
-      "event_start": "2026-11-01",
-      "event_end": "2026-11-30",
-      "time": "09:00~17:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve2&searchCate1=B&bookingCode=1651",
-      "capacity": "정원 1380명",
       "age_tag": "ok",
       "group_only": false,
       "as_of": "2026-11-17 12:17"

@@ -62,4 +62,24 @@ DESCRIPTION:곧 신청 오픈: 쌍둥이자리 유성우 기념 특별관
  측행사
 END:VALARM
 END:VEVENT
+BEGIN:VEVENT
+UID:gsc-960-apply@family-activity
+DTSTAMP:20261201T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:🔔 신청 오픈: 2026 크리스마스 특별행사 - 상상 
+ 가득! 패밀리 크리스마스
+LOCATION:국립광주과학관 (광주 북구 첨단과기로 235)
+DESCRIPTION:국립광주과학관\n대상: \n접수: 2026-12-01 ~ 2026-12
+ -27\nhttps://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18
+ _337&evSEQ=960
+URL:https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_3
+ 37&evSEQ=960
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:곧 신청 오픈: 2026 크리스마스 특별행사 - 상상
+  가득! 패밀리 크리스마스
+END:VALARM
+END:VEVENT
 END:VCALENDAR

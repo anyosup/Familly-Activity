@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 18:39",
+  "updated_at": "2026-12-03 01:29",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -11,7 +11,7 @@
       "place": "국립나주박물관 (나주 반남면 고분로 747)",
       "target": "관람객 누구나/ 사전 신청 없이 현장 참여",
       "price": "",
-      "status": "접수마감",
+      "status": "접수중",
       "apply_start": "2026-11-11",
       "apply_end": "2027-02-10",
       "event_start": "2026-11-11",
@@ -23,7 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2672",
@@ -46,7 +46,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2679",
@@ -69,7 +69,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2680",
@@ -92,7 +92,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2681",
@@ -115,7 +115,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2682",
@@ -138,7 +138,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2683",
@@ -161,7 +161,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2684",
@@ -184,7 +184,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2685",
@@ -207,7 +207,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2673",
@@ -230,7 +230,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2988",
@@ -253,7 +253,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2989",
@@ -276,7 +276,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2990",
@@ -299,7 +299,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2938",
@@ -322,7 +322,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2991",
@@ -345,7 +345,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2987",
@@ -368,7 +368,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2674",
@@ -391,7 +391,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2742",
@@ -414,7 +414,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2952",
@@ -437,7 +437,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2977",
@@ -460,7 +460,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2971",
@@ -483,7 +483,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-2979",
@@ -506,7 +506,7 @@
       "phone": "062-960-6114",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-820",
@@ -529,7 +529,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-960",
@@ -552,7 +552,30 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
+    },
+    {
+      "id": "gsc-961",
+      "source": "국립광주과학관",
+      "kind": "과학관",
+      "category": "행사(주말/계기별/기념일 행사)",
+      "park": "국립광주과학관",
+      "title": "2026년 크리스마스 특별공연",
+      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
+      "target": "",
+      "price": "1,000원",
+      "status": "접수중",
+      "apply_start": "2026-12-02",
+      "apply_end": "2026-12-24",
+      "event_start": "2026-12-25",
+      "event_end": "2026-12-27",
+      "time": "",
+      "summary": "",
+      "url": "https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_337&evSEQ=961",
+      "phone": "062-960-6114",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-956",
@@ -575,7 +598,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-823",
@@ -598,7 +621,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-959",
@@ -621,7 +644,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "gsc-958",
@@ -644,7 +667,7 @@
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "acc-EM_0000009973",
@@ -667,7 +690,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "acc-EM_0000009974",
@@ -690,7 +713,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "ndf-9137",
@@ -715,7 +738,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "ndf-9119",
@@ -740,7 +763,7 @@
       "group_only": false,
       "notice_date": "2026-10-27",
       "closed": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "ndf-9111",
@@ -765,32 +788,7 @@
       "group_only": false,
       "notice_date": "2026-10-22",
       "closed": true,
-      "as_of": "2026-12-01 18:39"
-    },
-    {
-      "id": "ndf-9078",
-      "source": "남도향토음식박물관",
-      "kind": "박물관·미술관",
-      "category": "전통음식 교육",
-      "park": "남도향토음식박물관",
-      "title": "2026년 남도전통음식강좌 겨울 수강생 모집 안내(향토밥상)",
-      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
-      "target": "성인 강좌",
-      "price": "",
-      "status": "마감",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": null,
-      "event_end": null,
-      "time": "",
-      "summary": "2026-10-02 공지 · 상태: 마감",
-      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9078&tag=&nPage=1",
-      "phone": "062-410-6847",
-      "age_tag": "no",
-      "group_only": false,
-      "notice_date": "2026-10-02",
-      "closed": true,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "scb-5",
@@ -815,16 +813,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2026-12-02",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-03",
-          "left": 111,
-          "open": true
-        },
         {
           "date": "2026-12-04",
           "left": 103,
@@ -977,7 +965,7 @@
         },
         {
           "date": "2027-01-08",
-          "left": 111,
+          "left": 101,
           "open": true
         },
         {
@@ -1037,7 +1025,7 @@
         },
         {
           "date": "2027-01-22",
-          "left": 111,
+          "left": 109,
           "open": true
         },
         {
@@ -1074,9 +1062,14 @@
           "date": "2027-01-30",
           "left": 111,
           "open": true
+        },
+        {
+          "date": "2027-01-31",
+          "left": 111,
+          "open": true
         }
       ],
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "scb-128",
@@ -1102,23 +1095,18 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-04",
-          "left": 29,
-          "open": true
-        },
-        {
           "date": "2026-12-05",
           "left": 12,
           "open": true
         },
         {
           "date": "2026-12-06",
-          "left": 15,
+          "left": 18,
           "open": true
         },
         {
           "date": "2026-12-11",
-          "left": 11,
+          "left": 10,
           "open": true
         },
         {
@@ -1128,7 +1116,7 @@
         },
         {
           "date": "2026-12-13",
-          "left": 30,
+          "left": 28,
           "open": true
         },
         {
@@ -1158,11 +1146,11 @@
         },
         {
           "date": "2026-12-27",
-          "left": 26,
+          "left": 24,
           "open": true
         }
       ],
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "scb-126",
@@ -1188,19 +1176,14 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-04",
-          "left": 4,
-          "open": true
-        },
-        {
           "date": "2026-12-05",
           "left": 0,
           "open": false
         },
         {
           "date": "2026-12-06",
-          "left": 1,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2026-12-11",
@@ -1244,8 +1227,8 @@
         },
         {
           "date": "2026-12-27",
-          "left": 1,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2027-01-01",
@@ -1264,8 +1247,8 @@
         },
         {
           "date": "2027-01-08",
-          "left": 7,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2027-01-09",
@@ -1316,9 +1299,14 @@
           "date": "2027-01-30",
           "left": 7,
           "open": true
+        },
+        {
+          "date": "2027-01-31",
+          "left": 7,
+          "open": true
         }
       ],
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "scb-3",
@@ -1343,16 +1331,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2026-12-02",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-03",
-          "left": 150,
-          "open": true
-        },
         {
           "date": "2026-12-04",
           "left": 134,
@@ -1390,7 +1368,7 @@
         },
         {
           "date": "2026-12-11",
-          "left": 150,
+          "left": 136,
           "open": true
         },
         {
@@ -1400,7 +1378,7 @@
         },
         {
           "date": "2026-12-13",
-          "left": 150,
+          "left": 123,
           "open": true
         },
         {
@@ -1489,7 +1467,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "scb-113",
@@ -1515,11 +1493,6 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-04",
-          "left": 13,
-          "open": true
-        },
-        {
           "date": "2026-12-11",
           "left": 12,
           "open": true
@@ -1530,7 +1503,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "scb-112",
@@ -1561,7 +1534,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "fes-3432658",
@@ -1584,7 +1557,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "fes-3488655",
@@ -1607,7 +1580,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3488655",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "fes-4067214",
@@ -1630,7 +1603,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "fes-2614198",
@@ -1653,7 +1626,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-01 18:39"
+      "as_of": "2026-12-03 01:29"
     },
     {
       "id": "GB171XXX07172",

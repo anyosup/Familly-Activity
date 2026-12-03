@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 01:29",
+  "updated_at": "2026-12-04 05:47",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,7 +23,951 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-03 01:29"
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "acc-EM_0000009973",
+      "source": "ACC 어린이문화원",
+      "kind": "박물관·미술관",
+      "category": "어린이 교육",
+      "park": "ACC 어린이문화원",
+      "title": "허브로 만나는 리스 만들기",
+      "place": "국립아시아문화전당 (광주 동구 문화전당로 38)",
+      "target": "모든 연령",
+      "price": "20,000원",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-11-28",
+      "event_end": "2026-12-06",
+      "time": "",
+      "summary": "다양한 허브의 특징, 향기, 용도에 대해 탐색해보고,\r\n리스의 구성 기법을 이용해 나만의 리스를 만들며\r\n자연 생태계에 대한 이해를 돕는 프로그램",
+      "url": "https://www.accf.or.kr/main/product/detail/ko/409",
+      "phone": "1899-5566",
+      "age_tag": "ok",
+      "group_only": false,
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "acc-EM_0000009974",
+      "source": "ACC 어린이문화원",
+      "kind": "박물관·미술관",
+      "category": "어린이 교육",
+      "park": "ACC 어린이문화원",
+      "title": "톡톡 크리스마스 향기 공방",
+      "place": "국립아시아문화전당 (광주 동구 문화전당로 38)",
+      "target": "모든 연령",
+      "price": "10,000원<br/>\r\n※유아가족반의 경우, 한 가족당 금액",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-12-19",
+      "event_end": "2026-12-25",
+      "time": "",
+      "summary": "크리스마스 오너먼트와 나만의 향수를 직접 만들며 빛과 향이\r\n어우러진 크리스마스 오브제를 창작하는 조향 수업",
+      "url": "https://www.accf.or.kr/main/product/detail/ko/410",
+      "phone": "1899-5566",
+      "age_tag": "ok",
+      "group_only": false,
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "ndf-9137",
+      "source": "남도향토음식박물관",
+      "kind": "박물관·미술관",
+      "category": "전통음식 교육",
+      "park": "남도향토음식박물관",
+      "title": "2026 어린이 식+문화 교육프로그램 참여 기관 모집(~모집완료 시)",
+      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
+      "target": "어린이·가족",
+      "price": "",
+      "status": "마감",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": null,
+      "event_end": null,
+      "time": "",
+      "summary": "2026-11-02 공지 · 상태: 마감",
+      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9137&tag=&nPage=1",
+      "phone": "062-410-6847",
+      "age_tag": "ok",
+      "group_only": false,
+      "notice_date": "2026-11-02",
+      "closed": true,
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "ndf-9119",
+      "source": "남도향토음식박물관",
+      "kind": "박물관·미술관",
+      "category": "전통음식 교육",
+      "park": "남도향토음식박물관",
+      "title": "2026년 남도전통음식강좌 겨울 수강생 모집 안내(계절반찬)",
+      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
+      "target": "성인 강좌",
+      "price": "",
+      "status": "마감",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": null,
+      "event_end": null,
+      "time": "",
+      "summary": "2026-10-27 공지 · 상태: 마감",
+      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9119&tag=&nPage=1",
+      "phone": "062-410-6847",
+      "age_tag": "no",
+      "group_only": false,
+      "notice_date": "2026-10-27",
+      "closed": true,
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "ndf-9111",
+      "source": "남도향토음식박물관",
+      "kind": "박물관·미술관",
+      "category": "전통음식 교육",
+      "park": "남도향토음식박물관",
+      "title": "야간 전통주 클래스 <가을밤의 남도, 아트-막> 수강생 모집",
+      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
+      "target": "",
+      "price": "",
+      "status": "마감",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": null,
+      "event_end": null,
+      "time": "",
+      "summary": "2026-10-22 공지 · 상태: 마감",
+      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9111&tag=&nPage=1",
+      "phone": "062-410-6847",
+      "age_tag": "check",
+      "group_only": false,
+      "notice_date": "2026-10-22",
+      "closed": true,
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "scb-5",
+      "source": "순천만습지",
+      "kind": "순천만습지",
+      "category": "생태체험",
+      "park": "순천만습지",
+      "title": "천문대 별빛 체험",
+      "place": "순천만 천문대",
+      "target": "",
+      "price": "순천만습지 관람요금의 50%",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2023-04-01",
+      "event_end": "2027-12-31",
+      "time": "1회, 2회, 3회",
+      "summary": "프로그램개요\r\n⦁ 밤하늘의 천체를 망원경을 통해 관측하고 별자리 이야기를 들으면서 천체투영실에서 가상의 하늘을 여행\r\n- 운영기간 : 매주 화~일요일 (제외일 : 월요일) \r\n- 운영시간 : 1시간 (1일 2회 내지 3회)\r\n천문대 별빛 체험을 프로그램명, 시작시간(1~2월, 11~12월/3~4월,9~10월/5~8월)로 나타낸표\r\n프로그램명\r\n시작시간\r\n1~2월,11~12월\r\n3~4월,9~10월\r\n5~8월\r\n별빛 1회\r\n19:00\r\n20:00\r\n20:30\r\n별빛 2회\r\n20:00\r\n20:30\r\n21:00\r\n별빛 3회\r\n21:00\r\n21:00\r\n※ 19:00 ~ 22:00 (계절별 일몰 시간에 따라 변경 됩니다)\r\n참여 방법\r\n⦁ 체험 1일 전까지 선착순 홈페이지 예약\r\n- 인원 : 37명 이내 (5명 미만 시 운영 취소)\r\n- 참가비 : 순천만습지 관람요금의 50%\r\n※ 순천만습지 관람권 소지 시 무료\r\n프로그램 구성\r\n⦁ 천체투영실 별자리 영상상영 및 해설 : 30분\r\n⦁ 관측실 별자리 해설 및 관측 : 30분\r\n안내사항\r\n⦁ 시작시간 10분 전까지 천문대 입구 로비에서 등록 확인\r\n⦁ 기상상황 등 주변 여건에 따라 프로그램이 변경 될 수 있음\r\n※ 예약취소 시 반드시 온라인으로 예약 취소하여 타인이 이용 할 수 있도록 협조바랍니다.",
+      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#5",
+      "capacity": "회당 37명",
+      "phone": "061-749-6074",
+      "age_tag": "check",
+      "group_only": false,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "left": 104,
+          "open": true
+        },
+        {
+          "date": "2026-12-06",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-08",
+          "left": 106,
+          "open": true
+        },
+        {
+          "date": "2026-12-09",
+          "left": 97,
+          "open": true
+        },
+        {
+          "date": "2026-12-10",
+          "left": 106,
+          "open": true
+        },
+        {
+          "date": "2026-12-11",
+          "left": 105,
+          "open": true
+        },
+        {
+          "date": "2026-12-12",
+          "left": 106,
+          "open": true
+        },
+        {
+          "date": "2026-12-13",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-15",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-16",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-17",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-18",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-19",
+          "left": 103,
+          "open": true
+        },
+        {
+          "date": "2026-12-20",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-22",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-23",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-24",
+          "left": 101,
+          "open": true
+        },
+        {
+          "date": "2026-12-25",
+          "left": 94,
+          "open": true
+        },
+        {
+          "date": "2026-12-26",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-27",
+          "left": 108,
+          "open": true
+        },
+        {
+          "date": "2026-12-29",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-30",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2026-12-31",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-01",
+          "left": 108,
+          "open": true
+        },
+        {
+          "date": "2027-01-02",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-03",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-05",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-06",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-07",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-08",
+          "left": 101,
+          "open": true
+        },
+        {
+          "date": "2027-01-09",
+          "left": 107,
+          "open": true
+        },
+        {
+          "date": "2027-01-10",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-12",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-13",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-14",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-15",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-16",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-17",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-19",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-20",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-21",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-22",
+          "left": 109,
+          "open": true
+        },
+        {
+          "date": "2027-01-23",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-24",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-26",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-27",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-28",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-29",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-30",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-01-31",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-02-02",
+          "left": 111,
+          "open": true
+        }
+      ],
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "scb-128",
+      "source": "순천만습지",
+      "kind": "순천만습지",
+      "category": "생태체험",
+      "park": "순천만습지",
+      "title": "순천만 탐조산책",
+      "place": "순천만습지 (순천시 순천만길 513-25)",
+      "target": "6살(만 5세) 이상부터 참여 가능합니다.(보호자 동반) / 도보 운영",
+      "price": "1인당 1만원",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-07-01",
+      "event_end": "2026-12-31",
+      "time": "1회, 2회",
+      "summary": "프로그램 개요\r\n - 순천만습지 탐방로를 걸으며 가을 나그네새와 텃새를 관찰하고, 조류의 생태와 서식환경을 알아보는 생태체험 프로그램\r\n- 전문 생태해설과 쌍안경을 활용한 탐조활동을 통해 순천만의 자연을 생생하게 체험\r\n ※ 6살(만 5세) 이상부터 참여 가능합니다.(보호자 동반) / 도보 운영\r\n운영 기간 및 시간\r\n-운영 기간 : 연중 매주 금,토,일요일과 공휴일\r\n-운영 시간 : 1일 2회 2시간씩\r\n * 10월: (1회)9:30~11:30, (2회)16:00~18:00 \r\n * 11월: (1회)9:30~11:30, (2회)15:00~17:00 \r\n * 12월: (1회)9:30~11:30, (2회)14:30~16:30 \r\n참여 방법\r\n-선착순 홈페이지 예약\r\n-참가인원 : 1회 15명이내\r\n-참가비 : 1인당 1만원\r\n프로그램 구성 \r\n- 역사관 집결 → 안전교육, 탐조시 주의 사항 및 쌍안경 사용법 숙지(20분)\r\n- 자연생태관 전시실 관람 및 체험 → 다양한 생태 전시물을 관람하며 조류와 습지 생태 알아보는시간(20분)\r\n- 생태해설 및 탐조활동 → 탐방로를 걸으며 새와 둥지, 먹이터 등 조류의 생태와 서식환경 관찰하기 (70분)\r\n-소감나누기(10분)\r\n안내 사항\r\n- 시작시간 10분전에 역사관에서 등록 확인\r\n- 어린이 참여자가 있는 경우, 반드시 보호자분도 함께 참여해야합니다.\r\n-기상상황등 주변여건에 따라 프로그램 내용이 변경될 수 있음\r\n-예약취소시 반드시 온라인으로 예약취소하여 타인이 이용할 수 있도록 협조 바랍니다.",
+      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#128",
+      "capacity": "회당 15명",
+      "phone": "061-749-6072",
+      "age_tag": "ok",
+      "group_only": false,
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "left": 14,
+          "open": true
+        },
+        {
+          "date": "2026-12-11",
+          "left": 6,
+          "open": true
+        },
+        {
+          "date": "2026-12-12",
+          "left": 21,
+          "open": true
+        },
+        {
+          "date": "2026-12-13",
+          "left": 28,
+          "open": true
+        },
+        {
+          "date": "2026-12-18",
+          "left": 28,
+          "open": true
+        },
+        {
+          "date": "2026-12-19",
+          "left": 15,
+          "open": true
+        },
+        {
+          "date": "2026-12-20",
+          "left": 24,
+          "open": true
+        },
+        {
+          "date": "2026-12-25",
+          "left": 13,
+          "open": true
+        },
+        {
+          "date": "2026-12-26",
+          "left": 20,
+          "open": true
+        },
+        {
+          "date": "2026-12-27",
+          "left": 24,
+          "open": true
+        }
+      ],
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "scb-126",
+      "source": "순천만습지",
+      "kind": "순천만습지",
+      "category": "생태체험",
+      "park": "순천만습지",
+      "title": "순천만 조류 탐험",
+      "place": "순천만습지 (순천시 순천만길 513-25)",
+      "target": "",
+      "price": "1인당 1만원",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-04-06",
+      "event_end": "2027-01-31",
+      "time": "14:00",
+      "summary": "프로그램 개요\r\n - 순천만 현장 전문가와 함께 순천만 일원의 주요 탐조지점을 직접 찾아가 순천만을 찾아오는 철새들과 텃새들을 탐험하듯 탐조하는 생태체험 프로그램 - 현장 탐조를 통해 조류의 생태적 특성(주변환경, 먹이활동 모습 등) 을 이해하고, 순천만 자연의 가치를 생생하게 체험할 수 있음\r\n운영기간 및 시간\r\n-운영 기간 : 연중 매주 금,토,일요일과 공휴일\r\n-운영 시간 : 1일 1회 3시간(14:00~17:00)\r\n참여 방법\r\n-선착순 홈페이지 예약\r\n-참가인원 : 1회 7명이내\r\n-참가비 : 1인당 1만원\r\n프로그램 구성\r\n - 매표소에서 입장료와 체험 참가비를 결제 후 역사관 집결\r\n → 안전교육, 탐조시 주의 사항 및 쌍안경 사용법 숙지(15분)\r\n- 순천만일원(농주,장산,거차 갯벌 중 1개소)→ 조류탐험(150분)\r\n * 개인차량 이동 or 카풀 이동\r\n- 순천만 복귀 및 소감나누기(15분)\r\n월별 중심소재 \r\n- 1월: 독수리 - 7월: 해오라기류\r\n- 2월: 맹금류 - 8월: 저어새 \r\n- 3월: 흑두루미 - 9월: 도요물떼새\r\n- 4월: 도요 물떼새 - 10월: 노랑부리저어새\r\n- 5월: 백로서식지 - 11월: 흑두루미\r\n - 6월: 개개비 -12월: 큰고니\r\n안내 사항\r\n-시작시간 10분전에 역사관에서 등록 확인\r\n-기상상황등 주변여건에 따라 프로그램 내용이 변경될 수 있음\r\n-예약취소시 반드시 온라인으로 예약취소하여 타인이 이용할 수 있도록 협조 바랍니다.",
+      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#126",
+      "capacity": "회당 7명",
+      "phone": "061-749-6072",
+      "age_tag": "check",
+      "group_only": false,
+      "dates": [
+        {
+          "date": "2026-12-06",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2026-12-11",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2026-12-12",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2026-12-13",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2026-12-18",
+          "left": 2,
+          "open": true
+        },
+        {
+          "date": "2026-12-19",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2026-12-20",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2026-12-25",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2026-12-26",
+          "left": 1,
+          "open": true
+        },
+        {
+          "date": "2026-12-27",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2027-01-01",
+          "left": 4,
+          "open": true
+        },
+        {
+          "date": "2027-01-02",
+          "left": 4,
+          "open": true
+        },
+        {
+          "date": "2027-01-03",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2027-01-08",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2027-01-09",
+          "left": 1,
+          "open": true
+        },
+        {
+          "date": "2027-01-10",
+          "left": 1,
+          "open": true
+        },
+        {
+          "date": "2027-01-15",
+          "left": 1,
+          "open": true
+        },
+        {
+          "date": "2027-01-16",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2027-01-17",
+          "left": 7,
+          "open": true
+        },
+        {
+          "date": "2027-01-22",
+          "left": 7,
+          "open": true
+        },
+        {
+          "date": "2027-01-23",
+          "left": 0,
+          "open": false
+        },
+        {
+          "date": "2027-01-24",
+          "left": 7,
+          "open": true
+        },
+        {
+          "date": "2027-01-29",
+          "left": 7,
+          "open": true
+        },
+        {
+          "date": "2027-01-30",
+          "left": 7,
+          "open": true
+        },
+        {
+          "date": "2027-01-31",
+          "left": 7,
+          "open": true
+        }
+      ],
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "scb-3",
+      "source": "순천만습지",
+      "kind": "순천만습지",
+      "category": "생태체험",
+      "park": "순천만습지",
+      "title": "순천만 동행 해설",
+      "place": "입구 옆 (순천만 작은 역사관)",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2023-04-01",
+      "event_end": "2026-12-31",
+      "time": "10:00, 11:00, 14:00, 15:00, 16:00",
+      "summary": "자연생태해설사 동행서비스(순천만 동행 해설) / 30분 코스\r\n- 운영기간 : 연중 무휴\r\n- 예약방법 : 순천만습지 방문 이틀 전까지 홈페이지 예약\r\n- 예약인원 : 1인 최대 30인까지 예약 가능\r\n- 출발(입구 옆 - 순천만 작은 역사관) : 10:00, 11:00, 14:00, 15:00, 16:00 (1일 5회)\r\n- 해설코스 : 순천만습지 입구 ~ 무진교까지 이동 해설\r\n※ 한국어 해설을 기본으로 합니다.\r\n※ 순천만습지 운영 사정상 변동 될 수 있습니다.",
+      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#3",
+      "capacity": "회당 30명",
+      "phone": "061-749-6052",
+      "age_tag": "check",
+      "group_only": false,
+      "dates": [
+        {
+          "date": "2026-12-05",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-06",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-07",
+          "left": 140,
+          "open": true
+        },
+        {
+          "date": "2026-12-08",
+          "left": 142,
+          "open": true
+        },
+        {
+          "date": "2026-12-09",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-10",
+          "left": 146,
+          "open": true
+        },
+        {
+          "date": "2026-12-11",
+          "left": 136,
+          "open": true
+        },
+        {
+          "date": "2026-12-12",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-13",
+          "left": 120,
+          "open": true
+        },
+        {
+          "date": "2026-12-14",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-15",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-16",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-17",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-18",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-19",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-20",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-21",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-22",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-23",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-24",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-25",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-26",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-27",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-29",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-30",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2026-12-31",
+          "left": 150,
+          "open": true
+        }
+      ],
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "scb-113",
+      "source": "순천만습지",
+      "kind": "순천만습지",
+      "category": "생태체험",
+      "park": "순천만습지",
+      "title": "밤 새워 내 별 찾기",
+      "place": "순천만습지 (순천시 순천만길 513-25)",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2024-06-13",
+      "event_end": "2026-12-26",
+      "time": "밤 새워 내 별 찾기",
+      "summary": "○ 프로그램 : 밤 새워 내 별 찾기(밤별)\r\n○ 주제 : 천체 관측\r\n○ 참여 : 최대 15명(8세 이상 참여 가능)\r\n○ 운영시간 : 금요일 밤 ~ 토요일 새벽 * 관측 여부에 따라 일정은 조정될 수 있음\r\n○ 장소 : 순천만천문대\r\n○ 체험비 : 10,000원\r\n시 간 \r\n소요시간\r\n내 용\r\n21:00\r\n -\r\n순천만천문대 집결\r\n21:00~21:10\r\n10′\r\n프로그램 안내\r\n21:10~21:40\r\n30′\r\n야간 천체 관측 - 1회차\r\n21:40~22:10\r\n30′\r\n투영실 영상 관람\r\n22:10~23:10\r\n60′\r\n문화강연 (천문과 문화)\r\n23:10~23:40\r\n30′\r\n스마트폰을 이용한 천체 관측, 촬영과 사진\r\n23:40~00:10\r\n30′\r\n야간 천체 관측 - 2회차",
+      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#113",
+      "capacity": "회당 15명",
+      "phone": "061-749-6072",
+      "age_tag": "check",
+      "group_only": false,
+      "dates": [
+        {
+          "date": "2026-12-11",
+          "left": 12,
+          "open": true
+        },
+        {
+          "date": "2026-12-25",
+          "left": 8,
+          "open": true
+        }
+      ],
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "scb-112",
+      "source": "순천만습지",
+      "kind": "순천만습지",
+      "category": "생태체험",
+      "park": "순천만습지",
+      "title": "꼴딱 새워 내 별 찾기",
+      "place": "순천만천문대",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2024-05-23",
+      "event_end": "2026-12-20",
+      "time": "꼴딱 새워 내 별 찾기",
+      "summary": "○ 프로그램 : 꼴딱 새워 내 별 찾기(꼴딱별)\r\n○ 주제 : 천체 관측\r\n○ 참여 : 최대 15명(15세 이상 참여 가능)\r\n○ 운영시간 : 토요일 밤 ~ 일요일 새벽 * 관측 여부에 따라 일정은 조정될 수 있음\r\n○ 장소 : 순천만천문대\r\n○ 체험비 : 10,000원\r\n *간식은 제공해 드리지 않습니다. 직접 준비해 주시기 바랍니다.\r\n시 간 \r\n소요시간\r\n프 로 그 램 내 용\r\n22:25\r\n순천만천문대 집결\r\n막차 22:25\r\n22:25~22:40\r\n15′\r\n프로그램 안내 및 프로그램 개요 안내\r\n22:40~23:20\r\n40′\r\n야간 천문관측 - 1회\r\n23:20~23:40\r\n20′\r\n스마트폰을 이용한 천체 관측, 촬영과 사진\r\n천문대 3층\r\n23:40~23:50\r\n10′\r\n휴식\r\n23:50~00:30\r\n40′\r\n간식 시간 (라면, 차 등 간단한 야식)\r\n천문대 2층\r\n00:30~01:30\r\n60′\r\n문화강연 (천문과 문화)\r\n강사 강연\r\n01:30~02:10\r\n40′\r\n야간 천문관측 및 천체 촬영- 2회\r\n천문대 3층\r\n02:10∼02:20\r\n10′\r\n휴식\r\n02:20~02:50\r\n30′\r\n망원경 조작 방법 및 사용법 안내\r\n02:50~04:30\r\n100′\r\n투영실 영상 관람\r\n04:30~04:40\r\n10′\r\n휴식\r\n04:40~05:20\r\n40′\r\n야간 천문관측 - 3회 (직접 찾아보기)\r\n05:20~05:50\r\n30′\r\n소감 나누기\r\n05:50~\r\n해산\r\n첫차 06:15",
+      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#112",
+      "capacity": "회당 15명",
+      "phone": "061-749-6072",
+      "age_tag": "check",
+      "group_only": false,
+      "dates": [
+        {
+          "date": "2026-12-19",
+          "left": 10,
+          "open": true
+        }
+      ],
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "fes-3432658",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "함평군",
+      "title": "함평 겨울빛축제",
+      "place": "전남광주통합특별시 함평군 함평읍 곤재로 27 함평엑스포공원 및 읍 시가지 일원",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-12-18",
+      "event_end": "2026-12-31",
+      "summary": "",
+      "phone": "061-320-2247",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "fes-3488655",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "북구",
+      "title": "2026 문화가 있는 날 청춘마이크",
+      "place": "전남광주통합특별시 북구 하서로 50 (운암동)",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-03-12",
+      "event_end": "2026-12-11",
+      "summary": "",
+      "phone": "062-412-1197",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/85/4039885_image2_1.jpg",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3488655",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "fes-4067214",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "여수시",
+      "title": "2026 섬 방문의 해",
+      "place": "전남광주통합특별시 여수시 선어시장길 6 (중앙동)",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-03-01",
+      "event_end": "2026-12-31",
+      "summary": "",
+      "phone": "070-4337-5058",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-04 05:47"
+    },
+    {
+      "id": "fes-2614198",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "서구",
+      "title": "2027 ACE Fair",
+      "place": "전남광주통합특별시 서구 상무누리로 30",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2027-09-23",
+      "event_end": "2027-09-26",
+      "summary": "",
+      "phone": "062-611-2242",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/34/4147834_image2_1.jpg",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-04 05:47"
     },
     {
       "id": "gsc-2672",
@@ -665,965 +1609,6 @@
       "summary": "",
       "url": "https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_39&evSEQ=958",
       "phone": "062-960-6114",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "acc-EM_0000009973",
-      "source": "ACC 어린이문화원",
-      "kind": "박물관·미술관",
-      "category": "어린이 교육",
-      "park": "ACC 어린이문화원",
-      "title": "허브로 만나는 리스 만들기",
-      "place": "국립아시아문화전당 (광주 동구 문화전당로 38)",
-      "target": "모든 연령",
-      "price": "20,000원",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-11-28",
-      "event_end": "2026-12-06",
-      "time": "",
-      "summary": "다양한 허브의 특징, 향기, 용도에 대해 탐색해보고,\r\n리스의 구성 기법을 이용해 나만의 리스를 만들며\r\n자연 생태계에 대한 이해를 돕는 프로그램",
-      "url": "https://www.accf.or.kr/main/product/detail/ko/409",
-      "phone": "1899-5566",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "acc-EM_0000009974",
-      "source": "ACC 어린이문화원",
-      "kind": "박물관·미술관",
-      "category": "어린이 교육",
-      "park": "ACC 어린이문화원",
-      "title": "톡톡 크리스마스 향기 공방",
-      "place": "국립아시아문화전당 (광주 동구 문화전당로 38)",
-      "target": "모든 연령",
-      "price": "10,000원<br/>\r\n※유아가족반의 경우, 한 가족당 금액",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-12-19",
-      "event_end": "2026-12-25",
-      "time": "",
-      "summary": "크리스마스 오너먼트와 나만의 향수를 직접 만들며 빛과 향이\r\n어우러진 크리스마스 오브제를 창작하는 조향 수업",
-      "url": "https://www.accf.or.kr/main/product/detail/ko/410",
-      "phone": "1899-5566",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "ndf-9137",
-      "source": "남도향토음식박물관",
-      "kind": "박물관·미술관",
-      "category": "전통음식 교육",
-      "park": "남도향토음식박물관",
-      "title": "2026 어린이 식+문화 교육프로그램 참여 기관 모집(~모집완료 시)",
-      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
-      "target": "어린이·가족",
-      "price": "",
-      "status": "마감",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": null,
-      "event_end": null,
-      "time": "",
-      "summary": "2026-11-02 공지 · 상태: 마감",
-      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9137&tag=&nPage=1",
-      "phone": "062-410-6847",
-      "age_tag": "ok",
-      "group_only": false,
-      "notice_date": "2026-11-02",
-      "closed": true,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "ndf-9119",
-      "source": "남도향토음식박물관",
-      "kind": "박물관·미술관",
-      "category": "전통음식 교육",
-      "park": "남도향토음식박물관",
-      "title": "2026년 남도전통음식강좌 겨울 수강생 모집 안내(계절반찬)",
-      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
-      "target": "성인 강좌",
-      "price": "",
-      "status": "마감",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": null,
-      "event_end": null,
-      "time": "",
-      "summary": "2026-10-27 공지 · 상태: 마감",
-      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9119&tag=&nPage=1",
-      "phone": "062-410-6847",
-      "age_tag": "no",
-      "group_only": false,
-      "notice_date": "2026-10-27",
-      "closed": true,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "ndf-9111",
-      "source": "남도향토음식박물관",
-      "kind": "박물관·미술관",
-      "category": "전통음식 교육",
-      "park": "남도향토음식박물관",
-      "title": "야간 전통주 클래스 <가을밤의 남도, 아트-막> 수강생 모집",
-      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
-      "target": "",
-      "price": "",
-      "status": "마감",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": null,
-      "event_end": null,
-      "time": "",
-      "summary": "2026-10-22 공지 · 상태: 마감",
-      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9111&tag=&nPage=1",
-      "phone": "062-410-6847",
-      "age_tag": "check",
-      "group_only": false,
-      "notice_date": "2026-10-22",
-      "closed": true,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "scb-5",
-      "source": "순천만습지",
-      "kind": "순천만습지",
-      "category": "생태체험",
-      "park": "순천만습지",
-      "title": "천문대 별빛 체험",
-      "place": "순천만 천문대",
-      "target": "",
-      "price": "순천만습지 관람요금의 50%",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2023-04-01",
-      "event_end": "2027-12-31",
-      "time": "1회, 2회, 3회",
-      "summary": "프로그램개요\r\n⦁ 밤하늘의 천체를 망원경을 통해 관측하고 별자리 이야기를 들으면서 천체투영실에서 가상의 하늘을 여행\r\n- 운영기간 : 매주 화~일요일 (제외일 : 월요일) \r\n- 운영시간 : 1시간 (1일 2회 내지 3회)\r\n천문대 별빛 체험을 프로그램명, 시작시간(1~2월, 11~12월/3~4월,9~10월/5~8월)로 나타낸표\r\n프로그램명\r\n시작시간\r\n1~2월,11~12월\r\n3~4월,9~10월\r\n5~8월\r\n별빛 1회\r\n19:00\r\n20:00\r\n20:30\r\n별빛 2회\r\n20:00\r\n20:30\r\n21:00\r\n별빛 3회\r\n21:00\r\n21:00\r\n※ 19:00 ~ 22:00 (계절별 일몰 시간에 따라 변경 됩니다)\r\n참여 방법\r\n⦁ 체험 1일 전까지 선착순 홈페이지 예약\r\n- 인원 : 37명 이내 (5명 미만 시 운영 취소)\r\n- 참가비 : 순천만습지 관람요금의 50%\r\n※ 순천만습지 관람권 소지 시 무료\r\n프로그램 구성\r\n⦁ 천체투영실 별자리 영상상영 및 해설 : 30분\r\n⦁ 관측실 별자리 해설 및 관측 : 30분\r\n안내사항\r\n⦁ 시작시간 10분 전까지 천문대 입구 로비에서 등록 확인\r\n⦁ 기상상황 등 주변 여건에 따라 프로그램이 변경 될 수 있음\r\n※ 예약취소 시 반드시 온라인으로 예약 취소하여 타인이 이용 할 수 있도록 협조바랍니다.",
-      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#5",
-      "capacity": "회당 37명",
-      "phone": "061-749-6074",
-      "age_tag": "check",
-      "group_only": false,
-      "dates": [
-        {
-          "date": "2026-12-04",
-          "left": 103,
-          "open": true
-        },
-        {
-          "date": "2026-12-05",
-          "left": 106,
-          "open": true
-        },
-        {
-          "date": "2026-12-06",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-08",
-          "left": 106,
-          "open": true
-        },
-        {
-          "date": "2026-12-09",
-          "left": 97,
-          "open": true
-        },
-        {
-          "date": "2026-12-10",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-11",
-          "left": 105,
-          "open": true
-        },
-        {
-          "date": "2026-12-12",
-          "left": 106,
-          "open": true
-        },
-        {
-          "date": "2026-12-13",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-15",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-16",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-17",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-18",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-19",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-20",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-22",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-23",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-24",
-          "left": 101,
-          "open": true
-        },
-        {
-          "date": "2026-12-25",
-          "left": 94,
-          "open": true
-        },
-        {
-          "date": "2026-12-26",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-27",
-          "left": 108,
-          "open": true
-        },
-        {
-          "date": "2026-12-29",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-30",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2026-12-31",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-01",
-          "left": 108,
-          "open": true
-        },
-        {
-          "date": "2027-01-02",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-03",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-05",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-06",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-07",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-08",
-          "left": 101,
-          "open": true
-        },
-        {
-          "date": "2027-01-09",
-          "left": 107,
-          "open": true
-        },
-        {
-          "date": "2027-01-10",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-12",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-13",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-14",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-15",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-16",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-17",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-19",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-20",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-21",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-22",
-          "left": 109,
-          "open": true
-        },
-        {
-          "date": "2027-01-23",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-24",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-26",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-27",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-28",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-29",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-30",
-          "left": 111,
-          "open": true
-        },
-        {
-          "date": "2027-01-31",
-          "left": 111,
-          "open": true
-        }
-      ],
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "scb-128",
-      "source": "순천만습지",
-      "kind": "순천만습지",
-      "category": "생태체험",
-      "park": "순천만습지",
-      "title": "순천만 탐조산책",
-      "place": "순천만습지 (순천시 순천만길 513-25)",
-      "target": "6살(만 5세) 이상부터 참여 가능합니다.(보호자 동반) / 도보 운영",
-      "price": "1인당 1만원",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-07-01",
-      "event_end": "2026-12-31",
-      "time": "1회, 2회",
-      "summary": "프로그램 개요\r\n - 순천만습지 탐방로를 걸으며 가을 나그네새와 텃새를 관찰하고, 조류의 생태와 서식환경을 알아보는 생태체험 프로그램\r\n- 전문 생태해설과 쌍안경을 활용한 탐조활동을 통해 순천만의 자연을 생생하게 체험\r\n ※ 6살(만 5세) 이상부터 참여 가능합니다.(보호자 동반) / 도보 운영\r\n운영 기간 및 시간\r\n-운영 기간 : 연중 매주 금,토,일요일과 공휴일\r\n-운영 시간 : 1일 2회 2시간씩\r\n * 10월: (1회)9:30~11:30, (2회)16:00~18:00 \r\n * 11월: (1회)9:30~11:30, (2회)15:00~17:00 \r\n * 12월: (1회)9:30~11:30, (2회)14:30~16:30 \r\n참여 방법\r\n-선착순 홈페이지 예약\r\n-참가인원 : 1회 15명이내\r\n-참가비 : 1인당 1만원\r\n프로그램 구성 \r\n- 역사관 집결 → 안전교육, 탐조시 주의 사항 및 쌍안경 사용법 숙지(20분)\r\n- 자연생태관 전시실 관람 및 체험 → 다양한 생태 전시물을 관람하며 조류와 습지 생태 알아보는시간(20분)\r\n- 생태해설 및 탐조활동 → 탐방로를 걸으며 새와 둥지, 먹이터 등 조류의 생태와 서식환경 관찰하기 (70분)\r\n-소감나누기(10분)\r\n안내 사항\r\n- 시작시간 10분전에 역사관에서 등록 확인\r\n- 어린이 참여자가 있는 경우, 반드시 보호자분도 함께 참여해야합니다.\r\n-기상상황등 주변여건에 따라 프로그램 내용이 변경될 수 있음\r\n-예약취소시 반드시 온라인으로 예약취소하여 타인이 이용할 수 있도록 협조 바랍니다.",
-      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#128",
-      "capacity": "회당 15명",
-      "phone": "061-749-6072",
-      "age_tag": "ok",
-      "group_only": false,
-      "dates": [
-        {
-          "date": "2026-12-05",
-          "left": 12,
-          "open": true
-        },
-        {
-          "date": "2026-12-06",
-          "left": 18,
-          "open": true
-        },
-        {
-          "date": "2026-12-11",
-          "left": 10,
-          "open": true
-        },
-        {
-          "date": "2026-12-12",
-          "left": 21,
-          "open": true
-        },
-        {
-          "date": "2026-12-13",
-          "left": 28,
-          "open": true
-        },
-        {
-          "date": "2026-12-18",
-          "left": 28,
-          "open": true
-        },
-        {
-          "date": "2026-12-19",
-          "left": 18,
-          "open": true
-        },
-        {
-          "date": "2026-12-20",
-          "left": 24,
-          "open": true
-        },
-        {
-          "date": "2026-12-25",
-          "left": 13,
-          "open": true
-        },
-        {
-          "date": "2026-12-26",
-          "left": 24,
-          "open": true
-        },
-        {
-          "date": "2026-12-27",
-          "left": 24,
-          "open": true
-        }
-      ],
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "scb-126",
-      "source": "순천만습지",
-      "kind": "순천만습지",
-      "category": "생태체험",
-      "park": "순천만습지",
-      "title": "순천만 조류 탐험",
-      "place": "순천만습지 (순천시 순천만길 513-25)",
-      "target": "",
-      "price": "1인당 1만원",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-04-06",
-      "event_end": "2027-01-31",
-      "time": "14:00",
-      "summary": "프로그램 개요\r\n - 순천만 현장 전문가와 함께 순천만 일원의 주요 탐조지점을 직접 찾아가 순천만을 찾아오는 철새들과 텃새들을 탐험하듯 탐조하는 생태체험 프로그램 - 현장 탐조를 통해 조류의 생태적 특성(주변환경, 먹이활동 모습 등) 을 이해하고, 순천만 자연의 가치를 생생하게 체험할 수 있음\r\n운영기간 및 시간\r\n-운영 기간 : 연중 매주 금,토,일요일과 공휴일\r\n-운영 시간 : 1일 1회 3시간(14:00~17:00)\r\n참여 방법\r\n-선착순 홈페이지 예약\r\n-참가인원 : 1회 7명이내\r\n-참가비 : 1인당 1만원\r\n프로그램 구성\r\n - 매표소에서 입장료와 체험 참가비를 결제 후 역사관 집결\r\n → 안전교육, 탐조시 주의 사항 및 쌍안경 사용법 숙지(15분)\r\n- 순천만일원(농주,장산,거차 갯벌 중 1개소)→ 조류탐험(150분)\r\n * 개인차량 이동 or 카풀 이동\r\n- 순천만 복귀 및 소감나누기(15분)\r\n월별 중심소재 \r\n- 1월: 독수리 - 7월: 해오라기류\r\n- 2월: 맹금류 - 8월: 저어새 \r\n- 3월: 흑두루미 - 9월: 도요물떼새\r\n- 4월: 도요 물떼새 - 10월: 노랑부리저어새\r\n- 5월: 백로서식지 - 11월: 흑두루미\r\n - 6월: 개개비 -12월: 큰고니\r\n안내 사항\r\n-시작시간 10분전에 역사관에서 등록 확인\r\n-기상상황등 주변여건에 따라 프로그램 내용이 변경될 수 있음\r\n-예약취소시 반드시 온라인으로 예약취소하여 타인이 이용할 수 있도록 협조 바랍니다.",
-      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#126",
-      "capacity": "회당 7명",
-      "phone": "061-749-6072",
-      "age_tag": "check",
-      "group_only": false,
-      "dates": [
-        {
-          "date": "2026-12-05",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-06",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-11",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-12",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-13",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-18",
-          "left": 2,
-          "open": true
-        },
-        {
-          "date": "2026-12-19",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-20",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-25",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-26",
-          "left": 1,
-          "open": true
-        },
-        {
-          "date": "2026-12-27",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2027-01-01",
-          "left": 4,
-          "open": true
-        },
-        {
-          "date": "2027-01-02",
-          "left": 4,
-          "open": true
-        },
-        {
-          "date": "2027-01-03",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2027-01-08",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2027-01-09",
-          "left": 1,
-          "open": true
-        },
-        {
-          "date": "2027-01-10",
-          "left": 1,
-          "open": true
-        },
-        {
-          "date": "2027-01-15",
-          "left": 4,
-          "open": true
-        },
-        {
-          "date": "2027-01-16",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2027-01-17",
-          "left": 7,
-          "open": true
-        },
-        {
-          "date": "2027-01-22",
-          "left": 7,
-          "open": true
-        },
-        {
-          "date": "2027-01-23",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2027-01-24",
-          "left": 7,
-          "open": true
-        },
-        {
-          "date": "2027-01-29",
-          "left": 7,
-          "open": true
-        },
-        {
-          "date": "2027-01-30",
-          "left": 7,
-          "open": true
-        },
-        {
-          "date": "2027-01-31",
-          "left": 7,
-          "open": true
-        }
-      ],
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "scb-3",
-      "source": "순천만습지",
-      "kind": "순천만습지",
-      "category": "생태체험",
-      "park": "순천만습지",
-      "title": "순천만 동행 해설",
-      "place": "입구 옆 (순천만 작은 역사관)",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2023-04-01",
-      "event_end": "2026-12-31",
-      "time": "10:00, 11:00, 14:00, 15:00, 16:00",
-      "summary": "자연생태해설사 동행서비스(순천만 동행 해설) / 30분 코스\r\n- 운영기간 : 연중 무휴\r\n- 예약방법 : 순천만습지 방문 이틀 전까지 홈페이지 예약\r\n- 예약인원 : 1인 최대 30인까지 예약 가능\r\n- 출발(입구 옆 - 순천만 작은 역사관) : 10:00, 11:00, 14:00, 15:00, 16:00 (1일 5회)\r\n- 해설코스 : 순천만습지 입구 ~ 무진교까지 이동 해설\r\n※ 한국어 해설을 기본으로 합니다.\r\n※ 순천만습지 운영 사정상 변동 될 수 있습니다.",
-      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#3",
-      "capacity": "회당 30명",
-      "phone": "061-749-6052",
-      "age_tag": "check",
-      "group_only": false,
-      "dates": [
-        {
-          "date": "2026-12-04",
-          "left": 134,
-          "open": true
-        },
-        {
-          "date": "2026-12-05",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-06",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-07",
-          "left": 140,
-          "open": true
-        },
-        {
-          "date": "2026-12-08",
-          "left": 142,
-          "open": true
-        },
-        {
-          "date": "2026-12-09",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-10",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-11",
-          "left": 136,
-          "open": true
-        },
-        {
-          "date": "2026-12-12",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-13",
-          "left": 123,
-          "open": true
-        },
-        {
-          "date": "2026-12-14",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-15",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-16",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-17",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-18",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-19",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-20",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-21",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-22",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-23",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-24",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-25",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-26",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-27",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-29",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-30",
-          "left": 150,
-          "open": true
-        },
-        {
-          "date": "2026-12-31",
-          "left": 150,
-          "open": true
-        }
-      ],
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "scb-113",
-      "source": "순천만습지",
-      "kind": "순천만습지",
-      "category": "생태체험",
-      "park": "순천만습지",
-      "title": "밤 새워 내 별 찾기",
-      "place": "순천만습지 (순천시 순천만길 513-25)",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2024-06-13",
-      "event_end": "2026-12-26",
-      "time": "밤 새워 내 별 찾기",
-      "summary": "○ 프로그램 : 밤 새워 내 별 찾기(밤별)\r\n○ 주제 : 천체 관측\r\n○ 참여 : 최대 15명(8세 이상 참여 가능)\r\n○ 운영시간 : 금요일 밤 ~ 토요일 새벽 * 관측 여부에 따라 일정은 조정될 수 있음\r\n○ 장소 : 순천만천문대\r\n○ 체험비 : 10,000원\r\n시 간 \r\n소요시간\r\n내 용\r\n21:00\r\n -\r\n순천만천문대 집결\r\n21:00~21:10\r\n10′\r\n프로그램 안내\r\n21:10~21:40\r\n30′\r\n야간 천체 관측 - 1회차\r\n21:40~22:10\r\n30′\r\n투영실 영상 관람\r\n22:10~23:10\r\n60′\r\n문화강연 (천문과 문화)\r\n23:10~23:40\r\n30′\r\n스마트폰을 이용한 천체 관측, 촬영과 사진\r\n23:40~00:10\r\n30′\r\n야간 천체 관측 - 2회차",
-      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#113",
-      "capacity": "회당 15명",
-      "phone": "061-749-6072",
-      "age_tag": "check",
-      "group_only": false,
-      "dates": [
-        {
-          "date": "2026-12-11",
-          "left": 12,
-          "open": true
-        },
-        {
-          "date": "2026-12-25",
-          "left": 8,
-          "open": true
-        }
-      ],
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "scb-112",
-      "source": "순천만습지",
-      "kind": "순천만습지",
-      "category": "생태체험",
-      "park": "순천만습지",
-      "title": "꼴딱 새워 내 별 찾기",
-      "place": "순천만천문대",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2024-05-23",
-      "event_end": "2026-12-20",
-      "time": "꼴딱 새워 내 별 찾기",
-      "summary": "○ 프로그램 : 꼴딱 새워 내 별 찾기(꼴딱별)\r\n○ 주제 : 천체 관측\r\n○ 참여 : 최대 15명(15세 이상 참여 가능)\r\n○ 운영시간 : 토요일 밤 ~ 일요일 새벽 * 관측 여부에 따라 일정은 조정될 수 있음\r\n○ 장소 : 순천만천문대\r\n○ 체험비 : 10,000원\r\n *간식은 제공해 드리지 않습니다. 직접 준비해 주시기 바랍니다.\r\n시 간 \r\n소요시간\r\n프 로 그 램 내 용\r\n22:25\r\n순천만천문대 집결\r\n막차 22:25\r\n22:25~22:40\r\n15′\r\n프로그램 안내 및 프로그램 개요 안내\r\n22:40~23:20\r\n40′\r\n야간 천문관측 - 1회\r\n23:20~23:40\r\n20′\r\n스마트폰을 이용한 천체 관측, 촬영과 사진\r\n천문대 3층\r\n23:40~23:50\r\n10′\r\n휴식\r\n23:50~00:30\r\n40′\r\n간식 시간 (라면, 차 등 간단한 야식)\r\n천문대 2층\r\n00:30~01:30\r\n60′\r\n문화강연 (천문과 문화)\r\n강사 강연\r\n01:30~02:10\r\n40′\r\n야간 천문관측 및 천체 촬영- 2회\r\n천문대 3층\r\n02:10∼02:20\r\n10′\r\n휴식\r\n02:20~02:50\r\n30′\r\n망원경 조작 방법 및 사용법 안내\r\n02:50~04:30\r\n100′\r\n투영실 영상 관람\r\n04:30~04:40\r\n10′\r\n휴식\r\n04:40~05:20\r\n40′\r\n야간 천문관측 - 3회 (직접 찾아보기)\r\n05:20~05:50\r\n30′\r\n소감 나누기\r\n05:50~\r\n해산\r\n첫차 06:15",
-      "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#112",
-      "capacity": "회당 15명",
-      "phone": "061-749-6072",
-      "age_tag": "check",
-      "group_only": false,
-      "dates": [
-        {
-          "date": "2026-12-19",
-          "left": 10,
-          "open": true
-        }
-      ],
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "fes-3432658",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "함평군",
-      "title": "함평 겨울빛축제",
-      "place": "전남광주통합특별시 함평군 함평읍 곤재로 27 함평엑스포공원 및 읍 시가지 일원",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-12-18",
-      "event_end": "2026-12-31",
-      "summary": "",
-      "phone": "061-320-2247",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "fes-3488655",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "북구",
-      "title": "2026 문화가 있는 날 청춘마이크",
-      "place": "전남광주통합특별시 북구 하서로 50 (운암동)",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-03-12",
-      "event_end": "2026-12-11",
-      "summary": "",
-      "phone": "062-412-1197",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/85/4039885_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3488655",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "fes-4067214",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "여수시",
-      "title": "2026 섬 방문의 해",
-      "place": "전남광주통합특별시 여수시 선어시장길 6 (중앙동)",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-03-01",
-      "event_end": "2026-12-31",
-      "summary": "",
-      "phone": "070-4337-5058",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "fes-2614198",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "서구",
-      "title": "2027 ACE Fair",
-      "place": "전남광주통합특별시 서구 상무누리로 30",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2027-09-23",
-      "event_end": "2027-09-26",
-      "summary": "",
-      "phone": "062-611-2242",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/34/4147834_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
       "as_of": "2026-12-03 01:29"

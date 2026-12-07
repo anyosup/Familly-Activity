@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 10:57",
+  "updated_at": "2026-12-07 11:09",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,30 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-06 10:57"
-    },
-    {
-      "id": "acc-EM_0000009973",
-      "source": "ACC 어린이문화원",
-      "kind": "박물관·미술관",
-      "category": "어린이 교육",
-      "park": "ACC 어린이문화원",
-      "title": "허브로 만나는 리스 만들기",
-      "place": "국립아시아문화전당 (광주 동구 문화전당로 38)",
-      "target": "모든 연령",
-      "price": "20,000원",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-11-28",
-      "event_end": "2026-12-06",
-      "time": "",
-      "summary": "다양한 허브의 특징, 향기, 용도에 대해 탐색해보고,\r\n리스의 구성 기법을 이용해 나만의 리스를 만들며\r\n자연 생태계에 대한 이해를 돕는 프로그램",
-      "url": "https://www.accf.or.kr/main/product/detail/ko/409",
-      "phone": "1899-5566",
-      "age_tag": "ok",
-      "group_only": false,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "acc-EM_0000009974",
@@ -69,7 +46,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "ndf-9137",
@@ -94,7 +71,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "ndf-9119",
@@ -119,7 +96,7 @@
       "group_only": false,
       "notice_date": "2026-10-27",
       "closed": true,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "ndf-9111",
@@ -144,7 +121,7 @@
       "group_only": false,
       "notice_date": "2026-10-22",
       "closed": true,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "scb-5",
@@ -186,17 +163,17 @@
         },
         {
           "date": "2026-12-11",
-          "left": 105,
+          "left": 104,
           "open": true
         },
         {
           "date": "2026-12-12",
-          "left": 106,
+          "left": 99,
           "open": true
         },
         {
           "date": "2026-12-13",
-          "left": 111,
+          "left": 107,
           "open": true
         },
         {
@@ -226,7 +203,7 @@
         },
         {
           "date": "2026-12-20",
-          "left": 111,
+          "left": 107,
           "open": true
         },
         {
@@ -246,7 +223,7 @@
         },
         {
           "date": "2026-12-25",
-          "left": 92,
+          "left": 87,
           "open": true
         },
         {
@@ -423,9 +400,14 @@
           "date": "2027-02-04",
           "left": 111,
           "open": true
+        },
+        {
+          "date": "2027-02-05",
+          "left": 108,
+          "open": true
         }
       ],
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "scb-128",
@@ -457,7 +439,7 @@
         },
         {
           "date": "2026-12-12",
-          "left": 15,
+          "left": 17,
           "open": true
         },
         {
@@ -472,7 +454,7 @@
         },
         {
           "date": "2026-12-19",
-          "left": 4,
+          "left": 2,
           "open": true
         },
         {
@@ -496,7 +478,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "scb-126",
@@ -563,8 +545,8 @@
         },
         {
           "date": "2026-12-27",
-          "left": 0,
-          "open": false
+          "left": 1,
+          "open": true
         },
         {
           "date": "2027-01-01",
@@ -573,7 +555,7 @@
         },
         {
           "date": "2027-01-02",
-          "left": 4,
+          "left": 1,
           "open": true
         },
         {
@@ -588,7 +570,7 @@
         },
         {
           "date": "2027-01-09",
-          "left": 4,
+          "left": 1,
           "open": true
         },
         {
@@ -642,7 +624,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "scb-3",
@@ -668,13 +650,8 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-07",
-          "left": 140,
-          "open": true
-        },
-        {
           "date": "2026-12-08",
-          "left": 142,
+          "left": 118,
           "open": true
         },
         {
@@ -788,7 +765,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "scb-113",
@@ -804,7 +781,7 @@
       "apply_start": null,
       "apply_end": null,
       "event_start": "2024-06-13",
-      "event_end": "2026-12-26",
+      "event_end": "2027-02-27",
       "time": "밤 새워 내 별 찾기",
       "summary": "○ 프로그램 : 밤 새워 내 별 찾기(밤별)\r\n○ 주제 : 천체 관측\r\n○ 참여 : 최대 15명(8세 이상 참여 가능)\r\n○ 운영시간 : 금요일 밤 ~ 토요일 새벽 * 관측 여부에 따라 일정은 조정될 수 있음\r\n○ 장소 : 순천만천문대\r\n○ 체험비 : 10,000원\r\n시 간 \r\n소요시간\r\n내 용\r\n21:00\r\n -\r\n순천만천문대 집결\r\n21:00~21:10\r\n10′\r\n프로그램 안내\r\n21:10~21:40\r\n30′\r\n야간 천체 관측 - 1회차\r\n21:40~22:10\r\n30′\r\n투영실 영상 관람\r\n22:10~23:10\r\n60′\r\n문화강연 (천문과 문화)\r\n23:10~23:40\r\n30′\r\n스마트폰을 이용한 천체 관측, 촬영과 사진\r\n23:40~00:10\r\n30′\r\n야간 천체 관측 - 2회차",
       "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#113",
@@ -820,11 +797,31 @@
         },
         {
           "date": "2026-12-25",
-          "left": 8,
+          "left": 4,
+          "open": true
+        },
+        {
+          "date": "2027-01-08",
+          "left": 15,
+          "open": true
+        },
+        {
+          "date": "2027-01-22",
+          "left": 15,
+          "open": true
+        },
+        {
+          "date": "2027-01-29",
+          "left": 15,
+          "open": true
+        },
+        {
+          "date": "2027-02-05",
+          "left": 15,
           "open": true
         }
       ],
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "scb-112",
@@ -840,7 +837,7 @@
       "apply_start": null,
       "apply_end": null,
       "event_start": "2024-05-23",
-      "event_end": "2026-12-20",
+      "event_end": "2027-02-19",
       "time": "꼴딱 새워 내 별 찾기",
       "summary": "○ 프로그램 : 꼴딱 새워 내 별 찾기(꼴딱별)\r\n○ 주제 : 천체 관측\r\n○ 참여 : 최대 15명(15세 이상 참여 가능)\r\n○ 운영시간 : 토요일 밤 ~ 일요일 새벽 * 관측 여부에 따라 일정은 조정될 수 있음\r\n○ 장소 : 순천만천문대\r\n○ 체험비 : 10,000원\r\n *간식은 제공해 드리지 않습니다. 직접 준비해 주시기 바랍니다.\r\n시 간 \r\n소요시간\r\n프 로 그 램 내 용\r\n22:25\r\n순천만천문대 집결\r\n막차 22:25\r\n22:25~22:40\r\n15′\r\n프로그램 안내 및 프로그램 개요 안내\r\n22:40~23:20\r\n40′\r\n야간 천문관측 - 1회\r\n23:20~23:40\r\n20′\r\n스마트폰을 이용한 천체 관측, 촬영과 사진\r\n천문대 3층\r\n23:40~23:50\r\n10′\r\n휴식\r\n23:50~00:30\r\n40′\r\n간식 시간 (라면, 차 등 간단한 야식)\r\n천문대 2층\r\n00:30~01:30\r\n60′\r\n문화강연 (천문과 문화)\r\n강사 강연\r\n01:30~02:10\r\n40′\r\n야간 천문관측 및 천체 촬영- 2회\r\n천문대 3층\r\n02:10∼02:20\r\n10′\r\n휴식\r\n02:20~02:50\r\n30′\r\n망원경 조작 방법 및 사용법 안내\r\n02:50~04:30\r\n100′\r\n투영실 영상 관람\r\n04:30~04:40\r\n10′\r\n휴식\r\n04:40~05:20\r\n40′\r\n야간 천문관측 - 3회 (직접 찾아보기)\r\n05:20~05:50\r\n30′\r\n소감 나누기\r\n05:50~\r\n해산\r\n첫차 06:15",
       "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#112",
@@ -853,9 +850,14 @@
           "date": "2026-12-19",
           "left": 10,
           "open": true
+        },
+        {
+          "date": "2027-01-16",
+          "left": 15,
+          "open": true
         }
       ],
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "fes-3432658",
@@ -878,7 +880,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "fes-3488655",
@@ -901,7 +903,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3488655",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "fes-4067214",
@@ -924,7 +926,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "fes-2614198",
@@ -947,7 +949,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-06 10:57"
+      "as_of": "2026-12-07 11:09"
     },
     {
       "id": "gsc-2672",
@@ -1268,29 +1270,6 @@
       "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_317&eduSEQ=2991",
       "phone": "062-960-6114",
       "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-03 01:29"
-    },
-    {
-      "id": "gsc-2987",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "교육(과학캠프)",
-      "park": "국립광주과학관",
-      "title": "2026 전파사랑 가족캠프",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "초등학생 이상 자녀 2~4인 가족(18가족)\n (50명)",
-      "price": "무료",
-      "status": "접수중",
-      "apply_start": "2026-11-19",
-      "apply_end": "2026-12-03",
-      "event_start": "2026-12-05",
-      "event_end": "2026-12-06",
-      "time": "16:00-22:00",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285_317&eduSEQ=2987",
-      "phone": "062-960-6114",
-      "age_tag": "no",
       "group_only": false,
       "as_of": "2026-12-03 01:29"
     },

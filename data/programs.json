@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08 15:56",
+  "updated_at": "2026-12-09 14:12",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,7 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010372",
@@ -46,7 +46,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010373",
@@ -69,7 +69,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010374",
@@ -92,7 +92,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010375",
@@ -115,7 +115,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010376",
@@ -138,7 +138,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010377",
@@ -161,7 +161,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010378",
@@ -184,7 +184,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010379",
@@ -207,7 +207,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000010380",
@@ -230,7 +230,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "acc-EM_0000009974",
@@ -253,7 +253,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "ndf-9137",
@@ -278,7 +278,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "ndf-9119",
@@ -303,7 +303,7 @@
       "group_only": false,
       "notice_date": "2026-10-27",
       "closed": true,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "ndf-9111",
@@ -328,7 +328,7 @@
       "group_only": false,
       "notice_date": "2026-10-22",
       "closed": true,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "scb-5",
@@ -354,11 +354,6 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-09",
-          "left": 79,
-          "open": true
-        },
-        {
           "date": "2026-12-10",
           "left": 106,
           "open": true
@@ -370,7 +365,7 @@
         },
         {
           "date": "2026-12-12",
-          "left": 91,
+          "left": 89,
           "open": true
         },
         {
@@ -400,7 +395,7 @@
         },
         {
           "date": "2026-12-19",
-          "left": 86,
+          "left": 83,
           "open": true
         },
         {
@@ -430,7 +425,7 @@
         },
         {
           "date": "2026-12-26",
-          "left": 111,
+          "left": 107,
           "open": true
         },
         {
@@ -612,9 +607,14 @@
           "date": "2027-02-06",
           "left": 111,
           "open": true
+        },
+        {
+          "date": "2027-02-07",
+          "left": 111,
+          "open": true
         }
       ],
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "scb-128",
@@ -685,7 +685,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "scb-126",
@@ -752,7 +752,7 @@
         },
         {
           "date": "2026-12-27",
-          "left": 1,
+          "left": 4,
           "open": true
         },
         {
@@ -822,7 +822,7 @@
         },
         {
           "date": "2027-01-30",
-          "left": 5,
+          "left": 3,
           "open": true
         },
         {
@@ -831,7 +831,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "scb-3",
@@ -856,11 +856,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2026-12-09",
-          "left": 105,
-          "open": true
-        },
         {
           "date": "2026-12-10",
           "left": 146,
@@ -898,7 +893,7 @@
         },
         {
           "date": "2026-12-18",
-          "left": 150,
+          "left": 120,
           "open": true
         },
         {
@@ -962,7 +957,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "scb-113",
@@ -987,11 +982,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2026-12-11",
-          "left": 11,
-          "open": true
-        },
         {
           "date": "2026-12-25",
           "left": 1,
@@ -1018,7 +1008,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "scb-112",
@@ -1054,7 +1044,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "fes-3432658",
@@ -1077,7 +1067,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "fes-3488655",
@@ -1100,7 +1090,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3488655",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "fes-4067214",
@@ -1123,7 +1113,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "fes-2614198",
@@ -1146,7 +1136,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-08 15:56"
+      "as_of": "2026-12-09 14:12"
     },
     {
       "id": "gsc-2672",

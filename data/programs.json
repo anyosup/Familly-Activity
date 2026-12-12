@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11 19:42",
+  "updated_at": "2026-12-12 19:49",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,7 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010372",
@@ -46,7 +46,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010373",
@@ -69,7 +69,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010374",
@@ -92,7 +92,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010375",
@@ -115,7 +115,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010376",
@@ -138,7 +138,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010377",
@@ -161,7 +161,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010378",
@@ -184,7 +184,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010379",
@@ -207,7 +207,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000010380",
@@ -230,7 +230,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "acc-EM_0000009974",
@@ -253,7 +253,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "gam-4165",
@@ -277,7 +277,7 @@
       "phone": "062-613-7100",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "ndf-9137",
@@ -302,7 +302,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "ndf-9119",
@@ -327,7 +327,7 @@
       "group_only": false,
       "notice_date": "2026-10-27",
       "closed": true,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "ndf-9111",
@@ -352,99 +352,7 @@
       "group_only": false,
       "notice_date": "2026-10-22",
       "closed": true,
-      "as_of": "2026-12-11 19:42"
-    },
-    {
-      "id": "fes-3432658",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "함평군",
-      "title": "함평 겨울빛축제",
-      "place": "전남광주통합특별시 함평군 함평읍 곤재로 27 함평엑스포공원 및 읍 시가지 일원",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-12-18",
-      "event_end": "2026-12-31",
-      "summary": "",
-      "phone": "061-320-2247",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-11 19:42"
-    },
-    {
-      "id": "fes-3488655",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "북구",
-      "title": "2026 문화가 있는 날 청춘마이크",
-      "place": "전남광주통합특별시 북구 하서로 50 (운암동)",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-03-12",
-      "event_end": "2026-12-11",
-      "summary": "",
-      "phone": "062-412-1197",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/85/4039885_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3488655",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-11 19:42"
-    },
-    {
-      "id": "fes-4067214",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "여수시",
-      "title": "2026 섬 방문의 해",
-      "place": "전남광주통합특별시 여수시 선어시장길 6 (중앙동)",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-03-01",
-      "event_end": "2026-12-31",
-      "summary": "",
-      "phone": "070-4337-5058",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-11 19:42"
-    },
-    {
-      "id": "fes-2614198",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "서구",
-      "title": "2027 ACE Fair",
-      "place": "전남광주통합특별시 서구 상무누리로 30",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2027-09-23",
-      "event_end": "2027-09-26",
-      "summary": "",
-      "phone": "062-611-2242",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/34/4147834_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-11 19:42"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "scb-5",
@@ -469,21 +377,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2026-12-10",
-          "left": 106,
-          "open": true
-        },
-        {
-          "date": "2026-12-11",
-          "left": 102,
-          "open": true
-        },
-        {
-          "date": "2026-12-12",
-          "left": 89,
-          "open": true
-        },
         {
           "date": "2026-12-13",
           "left": 107,
@@ -511,7 +404,7 @@
         },
         {
           "date": "2026-12-19",
-          "left": 83,
+          "left": 86,
           "open": true
         },
         {
@@ -531,17 +424,17 @@
         },
         {
           "date": "2026-12-24",
-          "left": 97,
+          "left": 101,
           "open": true
         },
         {
           "date": "2026-12-25",
-          "left": 84,
+          "left": 74,
           "open": true
         },
         {
           "date": "2026-12-26",
-          "left": 107,
+          "left": 104,
           "open": true
         },
         {
@@ -571,7 +464,7 @@
         },
         {
           "date": "2027-01-02",
-          "left": 111,
+          "left": 103,
           "open": true
         },
         {
@@ -728,9 +621,19 @@
           "date": "2027-02-07",
           "left": 111,
           "open": true
+        },
+        {
+          "date": "2027-02-08",
+          "left": 111,
+          "open": true
+        },
+        {
+          "date": "2027-02-09",
+          "left": 111,
+          "open": true
         }
       ],
-      "as_of": "2026-12-09 14:12"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "scb-128",
@@ -756,21 +659,6 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-11",
-          "left": 6,
-          "open": true
-        },
-        {
-          "date": "2026-12-12",
-          "left": 12,
-          "open": true
-        },
-        {
-          "date": "2026-12-13",
-          "left": 26,
-          "open": true
-        },
-        {
           "date": "2026-12-18",
           "left": 28,
           "open": true
@@ -782,26 +670,26 @@
         },
         {
           "date": "2026-12-20",
-          "left": 21,
+          "left": 22,
           "open": true
         },
         {
           "date": "2026-12-25",
-          "left": 13,
+          "left": 16,
           "open": true
         },
         {
           "date": "2026-12-26",
-          "left": 19,
+          "left": 12,
           "open": true
         },
         {
           "date": "2026-12-27",
-          "left": 24,
+          "left": 21,
           "open": true
         }
       ],
-      "as_of": "2026-12-09 14:12"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "scb-126",
@@ -817,7 +705,7 @@
       "apply_start": null,
       "apply_end": null,
       "event_start": "2026-04-06",
-      "event_end": "2027-01-31",
+      "event_end": "2027-02-28",
       "time": "14:00",
       "summary": "프로그램 개요\r\n - 순천만 현장 전문가와 함께 순천만 일원의 주요 탐조지점을 직접 찾아가 순천만을 찾아오는 철새들과 텃새들을 탐험하듯 탐조하는 생태체험 프로그램 - 현장 탐조를 통해 조류의 생태적 특성(주변환경, 먹이활동 모습 등) 을 이해하고, 순천만 자연의 가치를 생생하게 체험할 수 있음\r\n운영기간 및 시간\r\n-운영 기간 : 연중 매주 금,토,일요일과 공휴일\r\n-운영 시간 : 1일 1회 3시간(14:00~17:00)\r\n참여 방법\r\n-선착순 홈페이지 예약\r\n-참가인원 : 1회 7명이내\r\n-참가비 : 1인당 1만원\r\n프로그램 구성\r\n - 매표소에서 입장료와 체험 참가비를 결제 후 역사관 집결\r\n → 안전교육, 탐조시 주의 사항 및 쌍안경 사용법 숙지(15분)\r\n- 순천만일원(농주,장산,거차 갯벌 중 1개소)→ 조류탐험(150분)\r\n * 개인차량 이동 or 카풀 이동\r\n- 순천만 복귀 및 소감나누기(15분)\r\n월별 중심소재 \r\n- 1월: 독수리 - 7월: 해오라기류\r\n- 2월: 맹금류 - 8월: 저어새 \r\n- 3월: 흑두루미 - 9월: 도요물떼새\r\n- 4월: 도요 물떼새 - 10월: 노랑부리저어새\r\n- 5월: 백로서식지 - 11월: 흑두루미\r\n - 6월: 개개비 -12월: 큰고니\r\n안내 사항\r\n-시작시간 10분전에 역사관에서 등록 확인\r\n-기상상황등 주변여건에 따라 프로그램 내용이 변경될 수 있음\r\n-예약취소시 반드시 온라인으로 예약취소하여 타인이 이용할 수 있도록 협조 바랍니다.",
       "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#126",
@@ -827,24 +715,9 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-11",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-12",
-          "left": 0,
-          "open": false
-        },
-        {
-          "date": "2026-12-13",
-          "left": 0,
-          "open": false
-        },
-        {
           "date": "2026-12-18",
-          "left": 2,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2026-12-19",
@@ -853,7 +726,7 @@
         },
         {
           "date": "2026-12-20",
-          "left": 1,
+          "left": 5,
           "open": true
         },
         {
@@ -868,8 +741,8 @@
         },
         {
           "date": "2026-12-27",
-          "left": 4,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2027-01-01",
@@ -878,8 +751,8 @@
         },
         {
           "date": "2027-01-02",
-          "left": 1,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2027-01-03",
@@ -918,7 +791,7 @@
         },
         {
           "date": "2027-01-22",
-          "left": 7,
+          "left": 3,
           "open": true
         },
         {
@@ -933,7 +806,7 @@
         },
         {
           "date": "2027-01-29",
-          "left": 7,
+          "left": 3,
           "open": true
         },
         {
@@ -945,9 +818,24 @@
           "date": "2027-01-31",
           "left": 7,
           "open": true
+        },
+        {
+          "date": "2027-02-05",
+          "left": 7,
+          "open": true
+        },
+        {
+          "date": "2027-02-06",
+          "left": 7,
+          "open": true
+        },
+        {
+          "date": "2027-02-07",
+          "left": 7,
+          "open": true
         }
       ],
-      "as_of": "2026-12-09 14:12"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "scb-3",
@@ -973,21 +861,6 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-10",
-          "left": 146,
-          "open": true
-        },
-        {
-          "date": "2026-12-11",
-          "left": 136,
-          "open": true
-        },
-        {
-          "date": "2026-12-12",
-          "left": 150,
-          "open": true
-        },
-        {
           "date": "2026-12-13",
           "left": 120,
           "open": true
@@ -1004,7 +877,7 @@
         },
         {
           "date": "2026-12-17",
-          "left": 150,
+          "left": 120,
           "open": true
         },
         {
@@ -1073,7 +946,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-09 14:12"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "scb-113",
@@ -1100,8 +973,8 @@
       "dates": [
         {
           "date": "2026-12-25",
-          "left": 1,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2027-01-08",
@@ -1124,7 +997,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-09 14:12"
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "scb-112",
@@ -1160,7 +1033,76 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-09 14:12"
+      "as_of": "2026-12-12 19:49"
+    },
+    {
+      "id": "fes-3432658",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "함평군",
+      "title": "함평 겨울빛축제",
+      "place": "전남광주통합특별시 함평군 함평읍 곤재로 27 함평엑스포공원 및 읍 시가지 일원",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-12-18",
+      "event_end": "2026-12-31",
+      "summary": "",
+      "phone": "061-320-2247",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-12 19:49"
+    },
+    {
+      "id": "fes-4067214",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "여수시",
+      "title": "2026 섬 방문의 해",
+      "place": "전남광주통합특별시 여수시 선어시장길 6 (중앙동)",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-03-01",
+      "event_end": "2026-12-31",
+      "summary": "",
+      "phone": "070-4337-5058",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/13/4067313_image2_1.jpg",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-12 19:49"
+    },
+    {
+      "id": "fes-2614198",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "서구",
+      "title": "2027 ACE Fair",
+      "place": "전남광주통합특별시 서구 상무누리로 30",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2027-09-23",
+      "event_end": "2027-09-26",
+      "summary": "",
+      "phone": "062-611-2242",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/34/4147834_image2_1.jpg",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-12 19:49"
     },
     {
       "id": "gsc-2672",
@@ -9772,29 +9714,6 @@
       "how_to_apply": "이용안내 페이지 → [예약하기] → 생활관 (로그인 필요)",
       "url": "https://reservation.knps.or.kr/contents/E/serviceGuide.do?deptId=B183001",
       "as_of": "2026-11-24 14:03"
-    },
-    {
-      "id": "gjr-1662",
-      "source": "광주시 바로예약",
-      "kind": "광주시 체험",
-      "category": "지역 농산물 활용 가치 공감 교육",
-      "park": "농식품가공창업보육센터",
-      "title": "2026 공유주방 첫걸음 과정, 10기(12/11 금)",
-      "place": "농식품가공창업보육센터 3층 교육장",
-      "target": "성인/청년",
-      "price": "무료",
-      "status": "",
-      "apply_start": "2026-11-13 09:00",
-      "apply_end": "2026-12-10 16:00",
-      "event_start": "2026-12-11",
-      "event_end": "2026-12-11",
-      "time": "09:00~15:00",
-      "summary": "",
-      "url": "https://www.gwangju.go.kr/reserve/bookingView.do?pageId=reserve1&searchCate1=A&bookingCode=1662",
-      "capacity": "정원 30명",
-      "age_tag": "no",
-      "group_only": false,
-      "as_of": "2026-11-17 12:17"
     },
     {
       "id": "gjr-1413",

@@ -15,24 +15,4 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:gam-4165-apply@family-activity
-DTSTAMP:20261211T000000Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:🔔 신청 오픈: 『뉴욕의 일곱 시선』 출간 기념 
- 북토크
-LOCATION:광주시립미술관 (광주 북구 하서로 52)
-DESCRIPTION:광주시립미술관\n대상: 모든 시민\n접수: 2026-12
- -11 ~ 2027-01-06\nhttps://gjartmuse.jeonnam-gwangju.go.kr/pj/pjEducate.p
- hp?pageID=artmuse0417000000&action=view&cat=250&seq=4165&type=edu
-URL:https://gjartmuse.jeonnam-gwangju.go.kr/pj/pjEducate.php?pageID=artmu
- se0417000000&action=view&cat=250&seq=4165&type=edu
-BEGIN:VALARM
-TRIGGER:-PT15H
-ACTION:DISPLAY
-DESCRIPTION:곧 신청 오픈: 『뉴욕의 일곱 시선』 출간 기
- 념 북토크
-END:VALARM
-END:VEVENT
 END:VCALENDAR

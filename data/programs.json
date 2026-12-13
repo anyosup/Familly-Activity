@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12 19:49",
+  "updated_at": "2026-12-13 17:55",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,7 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010372",
@@ -46,7 +46,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010373",
@@ -69,7 +69,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010374",
@@ -92,7 +92,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010375",
@@ -115,7 +115,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010376",
@@ -138,7 +138,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010377",
@@ -161,7 +161,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010378",
@@ -184,7 +184,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010379",
@@ -207,7 +207,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000010380",
@@ -230,7 +230,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "acc-EM_0000009974",
@@ -253,7 +253,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "gam-4165",
@@ -277,7 +277,7 @@
       "phone": "062-613-7100",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "ndf-9137",
@@ -302,7 +302,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "ndf-9119",
@@ -327,7 +327,7 @@
       "group_only": false,
       "notice_date": "2026-10-27",
       "closed": true,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "ndf-9111",
@@ -352,7 +352,7 @@
       "group_only": false,
       "notice_date": "2026-10-22",
       "closed": true,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "scb-5",
@@ -377,11 +377,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2026-12-13",
-          "left": 107,
-          "open": true
-        },
         {
           "date": "2026-12-15",
           "left": 111,
@@ -429,7 +424,7 @@
         },
         {
           "date": "2026-12-25",
-          "left": 74,
+          "left": 70,
           "open": true
         },
         {
@@ -444,7 +439,7 @@
         },
         {
           "date": "2026-12-29",
-          "left": 111,
+          "left": 105,
           "open": true
         },
         {
@@ -631,9 +626,14 @@
           "date": "2027-02-09",
           "left": 111,
           "open": true
+        },
+        {
+          "date": "2027-02-11",
+          "left": 111,
+          "open": true
         }
       ],
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "scb-128",
@@ -665,7 +665,7 @@
         },
         {
           "date": "2026-12-19",
-          "left": 2,
+          "left": 1,
           "open": true
         },
         {
@@ -680,7 +680,7 @@
         },
         {
           "date": "2026-12-26",
-          "left": 12,
+          "left": 8,
           "open": true
         },
         {
@@ -689,7 +689,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "scb-126",
@@ -835,7 +835,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "scb-3",
@@ -861,13 +861,8 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-13",
-          "left": 120,
-          "open": true
-        },
-        {
           "date": "2026-12-14",
-          "left": 150,
+          "left": 148,
           "open": true
         },
         {
@@ -932,7 +927,7 @@
         },
         {
           "date": "2026-12-29",
-          "left": 150,
+          "left": 144,
           "open": true
         },
         {
@@ -946,7 +941,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "scb-113",
@@ -997,7 +992,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "scb-112",
@@ -1033,7 +1028,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "fes-3432658",
@@ -1056,7 +1051,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "fes-4067214",
@@ -1079,7 +1074,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "fes-2614198",
@@ -1102,7 +1097,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-12 19:49"
+      "as_of": "2026-12-13 17:55"
     },
     {
       "id": "gsc-2672",

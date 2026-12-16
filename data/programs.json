@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 00:10",
+  "updated_at": "2026-12-16 18:22",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,7 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010372",
@@ -46,7 +46,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010373",
@@ -69,7 +69,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010374",
@@ -92,7 +92,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010375",
@@ -115,7 +115,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010376",
@@ -138,7 +138,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010377",
@@ -161,7 +161,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010378",
@@ -184,7 +184,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010379",
@@ -207,7 +207,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000010380",
@@ -230,7 +230,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "acc-EM_0000009974",
@@ -253,7 +253,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "gam-4165",
@@ -277,7 +277,7 @@
       "phone": "062-613-7100",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "ndf-9137",
@@ -302,7 +302,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "ndf-9119",
@@ -327,7 +327,7 @@
       "group_only": false,
       "notice_date": "2026-10-27",
       "closed": true,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "ndf-9111",
@@ -352,7 +352,7 @@
       "group_only": false,
       "notice_date": "2026-10-22",
       "closed": true,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "scb-5",
@@ -424,7 +424,7 @@
         },
         {
           "date": "2026-12-27",
-          "left": 108,
+          "left": 102,
           "open": true
         },
         {
@@ -638,7 +638,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "scb-128",
@@ -670,7 +670,7 @@
         },
         {
           "date": "2026-12-19",
-          "left": 1,
+          "left": 4,
           "open": true
         },
         {
@@ -690,11 +690,11 @@
         },
         {
           "date": "2026-12-27",
-          "left": 15,
+          "left": 12,
           "open": true
         }
       ],
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "scb-126",
@@ -721,8 +721,8 @@
       "dates": [
         {
           "date": "2026-12-18",
-          "left": 0,
-          "open": false
+          "left": 3,
+          "open": true
         },
         {
           "date": "2026-12-19",
@@ -771,8 +771,8 @@
         },
         {
           "date": "2027-01-09",
-          "left": 1,
-          "open": true
+          "left": 0,
+          "open": false
         },
         {
           "date": "2027-01-10",
@@ -791,8 +791,8 @@
         },
         {
           "date": "2027-01-17",
-          "left": 0,
-          "open": false
+          "left": 3,
+          "open": true
         },
         {
           "date": "2027-01-22",
@@ -855,7 +855,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "scb-3",
@@ -892,7 +892,7 @@
         },
         {
           "date": "2026-12-19",
-          "left": 139,
+          "left": 137,
           "open": true
         },
         {
@@ -907,7 +907,7 @@
         },
         {
           "date": "2026-12-22",
-          "left": 150,
+          "left": 120,
           "open": true
         },
         {
@@ -951,7 +951,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "scb-113",
@@ -1002,7 +1002,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "scb-112",
@@ -1029,7 +1029,7 @@
       "dates": [
         {
           "date": "2026-12-19",
-          "left": 5,
+          "left": 4,
           "open": true
         },
         {
@@ -1039,11 +1039,11 @@
         },
         {
           "date": "2027-02-13",
-          "left": 15,
+          "left": 12,
           "open": true
         }
       ],
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "fes-3432658",
@@ -1066,7 +1066,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "fes-4067214",
@@ -1089,7 +1089,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "fes-2614198",
@@ -1112,7 +1112,30 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-16 00:10"
+      "as_of": "2026-12-16 18:22"
+    },
+    {
+      "id": "fes-4271041",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "동구",
+      "title": "ACC 윈터 페스타",
+      "place": "전남광주통합특별시 동구 문화전당로 38 (광산동) 국립아시아문화전당 아시아 문화광장",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2026-12-18",
+      "event_end": "2026-12-27",
+      "summary": "",
+      "phone": "1899-5566",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/52/4271052_image2_1.png",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4271041",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-16 18:22"
     },
     {
       "id": "gsc-2672",

@@ -15,4 +15,76 @@ TZOFFSETTO:+0900
 TZNAME:KST
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:gsc-3012-apply@family-activity
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🔔 신청 오픈: 씽씽스팀 1기 토요일(A~C반)
+LOCATION:국립광주과학관 (광주 북구 첨단과기로 235)
+DESCRIPTION:국립광주과학관\n대상: 6세(2021년생)\, 7세(2020
+ 년생)\n (12명)\n접수: 2027-01-02 ~ 2027-01-07\nhttps://www.sciencec
+ enter.or.kr/kor/edu/index.do?mode=view&menuId=285_286_294&eduSEQ=3012
+URL:https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285
+ _286_294&eduSEQ=3012
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:곧 신청 오픈: 씽씽스팀 1기 토요일(A~C반)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gsc-3013-apply@family-activity
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🔔 신청 오픈: 씽씽스팀 1기 토요일(D~F반)
+LOCATION:국립광주과학관 (광주 북구 첨단과기로 235)
+DESCRIPTION:국립광주과학관\n대상: 6세(2021년생)\, 7세(2020
+ 년생)\n (12명)\n접수: 2027-01-02 ~ 2027-01-07\nhttps://www.sciencec
+ enter.or.kr/kor/edu/index.do?mode=view&menuId=285_286_294&eduSEQ=3013
+URL:https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285
+ _286_294&eduSEQ=3013
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:곧 신청 오픈: 씽씽스팀 1기 토요일(D~F반)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gsc-3014-apply@family-activity
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🔔 신청 오픈: 씽씽스팀 1기 일요일(A~C반)
+LOCATION:국립광주과학관 (광주 북구 첨단과기로 235)
+DESCRIPTION:국립광주과학관\n대상: 6세(2021년생)\, 7세(2020
+ 년생)\n (12명)\n접수: 2027-01-02 ~ 2027-01-07\nhttps://www.sciencec
+ enter.or.kr/kor/edu/index.do?mode=view&menuId=285_286_294&eduSEQ=3014
+URL:https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285
+ _286_294&eduSEQ=3014
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:곧 신청 오픈: 씽씽스팀 1기 일요일(A~C반)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:gsc-3015-apply@family-activity
+DTSTAMP:20270102T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🔔 신청 오픈: 씽씽스팀 1기 일요일(D~F반)
+LOCATION:국립광주과학관 (광주 북구 첨단과기로 235)
+DESCRIPTION:국립광주과학관\n대상: 6세(2021년생)\, 7세(2020
+ 년생)\n (12명)\n접수: 2027-01-02 ~ 2027-01-07\nhttps://www.sciencec
+ enter.or.kr/kor/edu/index.do?mode=view&menuId=285_286_294&eduSEQ=3015
+URL:https://www.sciencecenter.or.kr/kor/edu/index.do?mode=view&menuId=285
+ _286_294&eduSEQ=3015
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:곧 신청 오픈: 씽씽스팀 1기 일요일(D~F반)
+END:VALARM
+END:VEVENT
 END:VCALENDAR

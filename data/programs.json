@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22 11:28",
+  "updated_at": "2026-12-23 09:52",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,7 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010372",
@@ -46,7 +46,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010373",
@@ -69,7 +69,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010374",
@@ -92,7 +92,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010375",
@@ -115,7 +115,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010376",
@@ -138,7 +138,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010377",
@@ -161,7 +161,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010378",
@@ -184,7 +184,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010379",
@@ -207,7 +207,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000010380",
@@ -230,7 +230,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "acc-EM_0000009974",
@@ -253,7 +253,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "gam-4165",
@@ -277,7 +277,7 @@
       "phone": "062-613-7100",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "ndf-9137",
@@ -302,7 +302,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "ndf-9119",
@@ -327,7 +327,7 @@
       "group_only": false,
       "notice_date": "2026-10-27",
       "closed": true,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "scb-5",
@@ -353,23 +353,18 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2026-12-23",
-          "left": 111,
-          "open": true
-        },
-        {
           "date": "2026-12-24",
-          "left": 94,
+          "left": 90,
           "open": true
         },
         {
           "date": "2026-12-25",
-          "left": 63,
+          "left": 60,
           "open": true
         },
         {
           "date": "2026-12-26",
-          "left": 92,
+          "left": 89,
           "open": true
         },
         {
@@ -379,7 +374,7 @@
         },
         {
           "date": "2026-12-29",
-          "left": 102,
+          "left": 98,
           "open": true
         },
         {
@@ -449,7 +444,7 @@
         },
         {
           "date": "2027-01-14",
-          "left": 111,
+          "left": 96,
           "open": true
         },
         {
@@ -611,9 +606,14 @@
           "date": "2027-02-20",
           "left": 111,
           "open": true
+        },
+        {
+          "date": "2027-02-21",
+          "left": 111,
+          "open": true
         }
       ],
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "scb-128",
@@ -629,7 +629,7 @@
       "apply_start": null,
       "apply_end": null,
       "event_start": "2026-07-01",
-      "event_end": "2026-12-31",
+      "event_end": "2027-01-31",
       "time": "1회, 2회",
       "summary": "프로그램 개요\r\n - 순천만습지 탐방로를 걸으며 가을 나그네새와 텃새를 관찰하고, 조류의 생태와 서식환경을 알아보는 생태체험 프로그램\r\n- 전문 생태해설과 쌍안경을 활용한 탐조활동을 통해 순천만의 자연을 생생하게 체험\r\n ※ 6살(만 5세) 이상부터 참여 가능합니다.(보호자 동반) / 도보 운영\r\n운영 기간 및 시간\r\n-운영 기간 : 연중 매주 금,토,일요일과 공휴일\r\n-운영 시간 : 1일 2회 2시간씩\r\n * 10월: (1회)9:30~11:30, (2회)16:00~18:00 \r\n * 11월: (1회)9:30~11:30, (2회)15:00~17:00 \r\n * 12월: (1회)9:30~11:30, (2회)14:30~16:30 \r\n참여 방법\r\n-선착순 홈페이지 예약\r\n-참가인원 : 1회 15명이내\r\n-참가비 : 1인당 1만원\r\n프로그램 구성 \r\n- 역사관 집결 → 안전교육, 탐조시 주의 사항 및 쌍안경 사용법 숙지(20분)\r\n- 자연생태관 전시실 관람 및 체험 → 다양한 생태 전시물을 관람하며 조류와 습지 생태 알아보는시간(20분)\r\n- 생태해설 및 탐조활동 → 탐방로를 걸으며 새와 둥지, 먹이터 등 조류의 생태와 서식환경 관찰하기 (70분)\r\n-소감나누기(10분)\r\n안내 사항\r\n- 시작시간 10분전에 역사관에서 등록 확인\r\n- 어린이 참여자가 있는 경우, 반드시 보호자분도 함께 참여해야합니다.\r\n-기상상황등 주변여건에 따라 프로그램 내용이 변경될 수 있음\r\n-예약취소시 반드시 온라인으로 예약취소하여 타인이 이용할 수 있도록 협조 바랍니다.",
       "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#128",
@@ -640,7 +640,7 @@
       "dates": [
         {
           "date": "2026-12-25",
-          "left": 6,
+          "left": 2,
           "open": true
         },
         {
@@ -652,9 +652,84 @@
           "date": "2026-12-27",
           "left": 1,
           "open": true
+        },
+        {
+          "date": "2027-01-01",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-02",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-03",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-08",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-09",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-10",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-15",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-16",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-17",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-22",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-23",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-24",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-29",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-30",
+          "left": 30,
+          "open": true
+        },
+        {
+          "date": "2027-01-31",
+          "left": 30,
+          "open": true
         }
       ],
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "scb-126",
@@ -808,9 +883,14 @@
           "date": "2027-02-20",
           "left": 4,
           "open": true
+        },
+        {
+          "date": "2027-02-21",
+          "left": 7,
+          "open": true
         }
       ],
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "scb-3",
@@ -826,7 +906,7 @@
       "apply_start": null,
       "apply_end": null,
       "event_start": "2023-04-01",
-      "event_end": "2026-12-31",
+      "event_end": "2027-01-31",
       "time": "10:00, 11:00, 14:00, 15:00, 16:00",
       "summary": "자연생태해설사 동행서비스(순천만 동행 해설) / 30분 코스\r\n- 운영기간 : 연중 무휴\r\n- 예약방법 : 순천만습지 방문 이틀 전까지 홈페이지 예약\r\n- 예약인원 : 1인 최대 30인까지 예약 가능\r\n- 출발(입구 옆 - 순천만 작은 역사관) : 10:00, 11:00, 14:00, 15:00, 16:00 (1일 5회)\r\n- 해설코스 : 순천만습지 입구 ~ 무진교까지 이동 해설\r\n※ 한국어 해설을 기본으로 합니다.\r\n※ 순천만습지 운영 사정상 변동 될 수 있습니다.",
       "url": "https://scbay.suncheon.go.kr/wetland/booking/0002/#3",
@@ -835,11 +915,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2026-12-23",
-          "left": 150,
-          "open": true
-        },
         {
           "date": "2026-12-24",
           "left": 150,
@@ -874,9 +949,159 @@
           "date": "2026-12-31",
           "left": 150,
           "open": true
+        },
+        {
+          "date": "2027-01-01",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-02",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-03",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-04",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-05",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-06",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-07",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-08",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-09",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-10",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-11",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-12",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-13",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-14",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-15",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-16",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-17",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-18",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-19",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-20",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-21",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-22",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-23",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-24",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-26",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-27",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-28",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-29",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-30",
+          "left": 150,
+          "open": true
+        },
+        {
+          "date": "2027-01-31",
+          "left": 150,
+          "open": true
         }
       ],
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "scb-113",
@@ -901,11 +1126,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2026-12-25",
-          "left": 0,
-          "open": false
-        },
         {
           "date": "2027-01-08",
           "left": 13,
@@ -932,7 +1152,7 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "scb-112",
@@ -959,7 +1179,7 @@
       "dates": [
         {
           "date": "2027-01-16",
-          "left": 13,
+          "left": 11,
           "open": true
         },
         {
@@ -968,7 +1188,30 @@
           "open": true
         }
       ],
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
+    },
+    {
+      "id": "fes-4001518",
+      "source": "한국관광공사",
+      "kind": "축제",
+      "category": "축제·행사",
+      "park": "무안군",
+      "title": "무안겨울숭어축제",
+      "place": "전남광주통합특별시 무안군 해제면 해제중앙로 13 해제면 양간다리 수산시장 일원",
+      "target": "",
+      "price": "",
+      "status": "",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": "2027-01-23",
+      "event_end": "2027-01-24",
+      "summary": "",
+      "phone": "061-450-5473",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/51/4288951_image2_1.jpg",
+      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4001518",
+      "age_tag": "check",
+      "group_only": false,
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "fes-661446",
@@ -991,7 +1234,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=661446",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "fes-3432658",
@@ -1014,7 +1257,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=3432658",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "fes-4067214",
@@ -1037,7 +1280,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4067214",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "fes-2614198",
@@ -1060,7 +1303,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "fes-4271041",
@@ -1083,7 +1326,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4271041",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-22 11:28"
+      "as_of": "2026-12-23 09:52"
     },
     {
       "id": "gsc-3006",

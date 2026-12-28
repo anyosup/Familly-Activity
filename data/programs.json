@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27 09:13",
+  "updated_at": "2026-12-28 09:24",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,7 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010372",
@@ -46,7 +46,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010373",
@@ -69,7 +69,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010374",
@@ -92,7 +92,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010375",
@@ -115,7 +115,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010376",
@@ -138,7 +138,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010377",
@@ -161,7 +161,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010378",
@@ -184,7 +184,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010379",
@@ -207,7 +207,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "acc-EM_0000010380",
@@ -230,7 +230,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "gam-4165",
@@ -254,7 +254,7 @@
       "phone": "062-613-7100",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "ndf-9137",
@@ -279,7 +279,7 @@
       "group_only": false,
       "notice_date": "2026-11-02",
       "closed": true,
-      "as_of": "2026-12-27 09:13"
+      "as_of": "2026-12-28 09:24"
     },
     {
       "id": "scb-5",
@@ -1226,29 +1226,6 @@
       "as_of": "2026-12-27 09:13"
     },
     {
-      "id": "fes-4271041",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "동구",
-      "title": "ACC 윈터 페스타",
-      "place": "전남광주통합특별시 동구 문화전당로 38 (광산동) 국립아시아문화전당 아시아 문화광장",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-12-18",
-      "event_end": "2026-12-27",
-      "summary": "",
-      "phone": "1899-5566",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/52/4271052_image2_1.png",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4271041",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-27 09:13"
-    },
-    {
       "id": "gsc-3006",
       "source": "국립광주과학관",
       "kind": "과학관",
@@ -1818,98 +1795,6 @@
       "time": "",
       "summary": "",
       "url": "https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_337&evSEQ=963",
-      "phone": "062-960-6114",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-21 09:01"
-    },
-    {
-      "id": "gsc-820",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "행사(주말/계기별/기념일 행사)",
-      "park": "국립광주과학관",
-      "title": "2026년 주말과학문화행사 안내사항",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "",
-      "price": "1,000원",
-      "status": "접수중",
-      "apply_start": "2024-12-25",
-      "apply_end": "2026-12-27",
-      "event_start": "2026-01-04",
-      "event_end": "2026-12-27",
-      "time": "",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_337&evSEQ=820",
-      "phone": "062-960-6114",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-21 09:01"
-    },
-    {
-      "id": "gsc-960",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "행사(주말/계기별/기념일 행사)",
-      "park": "국립광주과학관",
-      "title": "2026 크리스마스 특별행사 - 상상 가득! 패밀리 크리스마스",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "",
-      "price": "프로그램별 상이",
-      "status": "접수중",
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-27",
-      "event_start": "2026-12-25",
-      "event_end": "2026-12-27",
-      "time": "",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_337&evSEQ=960",
-      "phone": "062-960-6114",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-21 09:01"
-    },
-    {
-      "id": "gsc-962",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "행사(주말/계기별/기념일 행사)",
-      "park": "국립광주과학관",
-      "title": "2026 크리스마스 연계해설 - 최강 썰매 대결",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "",
-      "price": "무료",
-      "status": "접수중",
-      "apply_start": "2026-12-01",
-      "apply_end": "2026-12-27",
-      "event_start": "2026-12-25",
-      "event_end": "2026-12-27",
-      "time": "",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_337&evSEQ=962",
-      "phone": "062-960-6114",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2026-12-21 09:01"
-    },
-    {
-      "id": "gsc-961",
-      "source": "국립광주과학관",
-      "kind": "과학관",
-      "category": "행사(주말/계기별/기념일 행사)",
-      "park": "국립광주과학관",
-      "title": "2026년 크리스마스 특별공연",
-      "place": "국립광주과학관 (광주 북구 첨단과기로 235)",
-      "target": "",
-      "price": "1,000원",
-      "status": "접수중",
-      "apply_start": "2026-12-02",
-      "apply_end": "2026-12-24",
-      "event_start": "2026-12-25",
-      "event_end": "2026-12-27",
-      "time": "",
-      "summary": "",
-      "url": "https://www.sciencecenter.or.kr/kor/ev/index.do?mode=view&menuId=18_337&evSEQ=961",
       "phone": "062-960-6114",
       "age_tag": "check",
       "group_only": false,

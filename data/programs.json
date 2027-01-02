@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 10:44",
+  "updated_at": "2027-01-02 10:45",
   "items": [
     {
       "id": "njm-EDU_0000000000000124",
@@ -23,7 +23,7 @@
       "phone": "061-330-7800",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010372",
@@ -46,7 +46,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010373",
@@ -69,7 +69,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010374",
@@ -92,7 +92,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010375",
@@ -115,7 +115,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010376",
@@ -138,7 +138,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010377",
@@ -161,7 +161,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010378",
@@ -184,7 +184,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010379",
@@ -207,7 +207,7 @@
       "phone": "1899-5566",
       "age_tag": "ok",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "acc-EM_0000010380",
@@ -230,7 +230,7 @@
       "phone": "1899-5566",
       "age_tag": "no",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "gam-4165",
@@ -254,32 +254,7 @@
       "phone": "062-613-7100",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
-    },
-    {
-      "id": "ndf-9137",
-      "source": "남도향토음식박물관",
-      "kind": "박물관·미술관",
-      "category": "전통음식 교육",
-      "park": "남도향토음식박물관",
-      "title": "2026 어린이 식+문화 교육프로그램 참여 기관 모집(~모집완료 시)",
-      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
-      "target": "어린이·가족",
-      "price": "",
-      "status": "마감",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": null,
-      "event_end": null,
-      "time": "",
-      "summary": "2026-11-02 공지 · 상태: 마감",
-      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9137&tag=&nPage=1",
-      "phone": "062-410-6847",
-      "age_tag": "ok",
-      "group_only": false,
-      "notice_date": "2026-11-02",
-      "closed": true,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "scb-5",
@@ -304,11 +279,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2027-01-02",
-          "left": 95,
-          "open": true
-        },
         {
           "date": "2027-01-03",
           "left": 107,
@@ -558,9 +528,14 @@
           "date": "2027-03-01",
           "left": 111,
           "open": true
+        },
+        {
+          "date": "2027-03-03",
+          "left": 111,
+          "open": true
         }
       ],
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "scb-128",
@@ -585,11 +560,6 @@
       "age_tag": "ok",
       "group_only": false,
       "dates": [
-        {
-          "date": "2027-01-03",
-          "left": 23,
-          "open": true
-        },
         {
           "date": "2027-01-08",
           "left": 26,
@@ -651,7 +621,7 @@
           "open": true
         }
       ],
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "scb-126",
@@ -676,11 +646,6 @@
       "age_tag": "check",
       "group_only": false,
       "dates": [
-        {
-          "date": "2027-01-03",
-          "left": 0,
-          "open": false
-        },
         {
           "date": "2027-01-08",
           "left": 0,
@@ -802,7 +767,7 @@
           "open": true
         }
       ],
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "scb-3",
@@ -828,13 +793,8 @@
       "group_only": false,
       "dates": [
         {
-          "date": "2027-01-02",
-          "left": 148,
-          "open": true
-        },
-        {
           "date": "2027-01-03",
-          "left": 150,
+          "left": 139,
           "open": true
         },
         {
@@ -973,7 +933,7 @@
           "open": true
         }
       ],
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "scb-113",
@@ -1029,7 +989,7 @@
           "open": true
         }
       ],
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "scb-112",
@@ -1065,7 +1025,7 @@
           "open": true
         }
       ],
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "fes-4001518",
@@ -1088,30 +1048,7 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=4001518",
       "age_tag": "check",
       "group_only": false,
-      "as_of": "2027-01-01 10:44"
-    },
-    {
-      "id": "fes-661446",
-      "source": "한국관광공사",
-      "kind": "축제",
-      "category": "축제·행사",
-      "park": "여수시",
-      "title": "여수향일암일출제",
-      "place": "전남광주통합특별시 여수시 돌산읍 향일암로 60 향일암 일출공원 및 대한불교조계종 향일암 일원",
-      "target": "",
-      "price": "",
-      "status": "",
-      "apply_start": null,
-      "apply_end": null,
-      "event_start": "2026-12-31",
-      "event_end": "2027-01-01",
-      "summary": "",
-      "phone": "061-659-4743",
-      "image": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image2_1.jpg",
-      "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=661446",
-      "age_tag": "check",
-      "group_only": false,
-      "as_of": "2027-01-01 10:44"
+      "as_of": "2027-01-02 10:45"
     },
     {
       "id": "fes-2614198",
@@ -1134,6 +1071,31 @@
       "url": "https://korean.visitkorea.or.kr/detail/fes_detail.do?cotid=2614198",
       "age_tag": "check",
       "group_only": false,
+      "as_of": "2027-01-02 10:45"
+    },
+    {
+      "id": "ndf-9137",
+      "source": "남도향토음식박물관",
+      "kind": "박물관·미술관",
+      "category": "전통음식 교육",
+      "park": "남도향토음식박물관",
+      "title": "2026 어린이 식+문화 교육프로그램 참여 기관 모집(~모집완료 시)",
+      "place": "남도향토음식박물관 (광주 북구 설죽로 477)",
+      "target": "어린이·가족",
+      "price": "",
+      "status": "마감",
+      "apply_start": null,
+      "apply_end": null,
+      "event_start": null,
+      "event_end": null,
+      "time": "",
+      "summary": "2026-11-02 공지 · 상태: 마감",
+      "url": "https://gbfmc.or.kr/board.es?mid=a40501000000&bid=0022&act=view&list_no=9137&tag=&nPage=1",
+      "phone": "062-410-6847",
+      "age_tag": "ok",
+      "group_only": false,
+      "notice_date": "2026-11-02",
+      "closed": true,
       "as_of": "2027-01-01 10:44"
     },
     {
